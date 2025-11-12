@@ -4,6 +4,20 @@ import { useEffect, useState } from "react"
 import type { Alert as AlertType } from "@/lib/types"
 import { AlertCircle, CheckCircle, AlertTriangle, Zap, Download, Filter, Clock, MapPin } from "lucide-react"
 
+// Tipos de nivel aceptados
+type AlertLevel = "ok" | "info" | "warning" | "critical"
+
+// Normalizador robusto de nivel (acepta variantes y cae a "info" si viene raro)
+function toAlertLevel(v: any): AlertLevel {
+  if (v === "ok" || v === "info" || v === "warning" || v === "critical") return v
+  const m = (String(v ?? "")).toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "")
+  if (["ok", "normal"].includes(m)) return "ok"
+  if (["info", "informacion", "información", "bajo", "low"].includes(m)) return "info"
+  if (["warning", "warn", "medio", "medium"].includes(m)) return "warning"
+  if (["critical", "critico", "critica", "alto", "high"].includes(m)) return "critical"
+  return "info"
+}
+
 export function AlertsTable() {
   const [alerts, setAlerts] = useState<AlertType[]>([])
   const [filterFloor, setFilterFloor] = useState("all")
@@ -14,6 +28,7 @@ export function AlertsTable() {
     fetchAlerts()
     const interval = setInterval(fetchAlerts, 5000)
     return () => clearInterval(interval)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [filterFloor, filterLevel])
 
   async function fetchAlerts() {
@@ -22,28 +37,41 @@ export function AlertsTable() {
       if (filterFloor !== "all") params.append("floor", filterFloor)
       if (filterLevel !== "all") params.append("level", filterLevel)
 
-      const response = await fetch(`/api/alerts?${params}`)
-      const data = await response.json()
-      setAlerts(data.alerts || [])
+      const res = await fetch(`/api/alerts?${params.toString()}`, { cache: "no-store" })
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      const text = await res.text()
+      if (!text) {
+        setAlerts([])
+      } else {
+        const json = JSON.parse(text)
+        setAlerts(Array.isArray(json.alerts) ? json.alerts : [])
+      }
     } catch (error) {
       console.error("Error fetching alerts:", error)
+      setAlerts([])
     } finally {
       setLoading(false)
     }
   }
 
-  const getAlertIcon = (level: string) => {
+  const getAlertIcon = (rawLevel: string) => {
+    const level = toAlertLevel(rawLevel)
     switch (level) {
       case "critical":
         return <AlertTriangle className="w-5 h-5" />
       case "warning":
         return <AlertCircle className="w-5 h-5" />
+      case "ok":
+      case "info":
       default:
         return <CheckCircle className="w-5 h-5" />
     }
   }
 
-  const statusConfig = {
+  const statusConfig: Record<
+    AlertLevel,
+    { bg: string; text: string; label: string; badge?: string }
+  > = {
     ok: { bg: "bg-accent/10 border-accent/30", text: "text-accent", label: "OK" },
     info: { bg: "bg-primary/10 border-primary/30", text: "text-primary", label: "Información" },
     warning: { bg: "bg-chart-3/20 border-chart-3/30", text: "text-chart-3", label: "Precaución" },
@@ -130,17 +158,23 @@ export function AlertsTable() {
         </div>
         <div className="metric-card border-destructive/30 bg-destructive/5">
           <p className="text-sm text-destructive font-medium mb-2">Críticas</p>
-          <p className="text-3xl font-bold text-destructive">{alerts.filter((a) => a.level === "critical").length}</p>
+          <p className="text-3xl font-bold text-destructive">
+            {alerts.filter((a) => toAlertLevel((a as any).level) === "critical").length}
+          </p>
           <p className="text-xs text-destructive/70 mt-2">Acción inmediata</p>
         </div>
         <div className="metric-card border-chart-3/30 bg-chart-3/5">
           <p className="text-sm text-chart-3 font-medium mb-2">Precauciones</p>
-          <p className="text-3xl font-bold text-chart-3">{alerts.filter((a) => a.level === "warning").length}</p>
+          <p className="text-3xl font-bold text-chart-3">
+            {alerts.filter((a) => toAlertLevel((a as any).level) === "warning").length}
+          </p>
           <p className="text-xs text-chart-3/70 mt-2">Revisión recomendada</p>
         </div>
         <div className="metric-card border-accent/30 bg-accent/5">
           <p className="text-sm text-accent font-medium mb-2">Información</p>
-          <p className="text-3xl font-bold text-accent">{alerts.filter((a) => a.level === "info").length}</p>
+          <p className="text-3xl font-bold text-accent">
+            {alerts.filter((a) => toAlertLevel((a as any).level) === "info").length}
+          </p>
           <p className="text-xs text-accent/70 mt-2">Datos de referencia</p>
         </div>
       </div>
@@ -160,14 +194,19 @@ export function AlertsTable() {
       ) : (
         <div className="space-y-3">
           {alerts.map((alert) => {
-            const config = statusConfig[alert.level as keyof typeof statusConfig]
+            const level = toAlertLevel((alert as any).level)
+            const config = statusConfig[level]
+            const variable = (alert as any).variable ?? "general"
+            const recommendation = (alert as any).recommendation ?? "Monitorear y verificar condiciones del ambiente."
+            const ts = new Date((alert as any).timestamp ?? Date.now())
+
             return (
-              <div key={alert.id} className={`metric-card border ${config.bg}`}>
+              <div key={alert.id ?? `${alert.floor}-${variable}-${ts.toISOString()}`} className={`metric-card border ${config.bg}`}>
                 <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
                   {/* Icon & Level */}
                   <div className="lg:col-span-1 flex items-start">
                     <div className={`p-2.5 rounded-lg ${config.bg} border ${config.text}`}>
-                      {getAlertIcon(alert.level)}
+                      {getAlertIcon(level)}
                     </div>
                   </div>
 
@@ -175,7 +214,7 @@ export function AlertsTable() {
                   <div className="lg:col-span-8">
                     <div className="flex items-start justify-between mb-2">
                       <div>
-                        <h4 className="font-bold text-foreground capitalize">{alert.variable}</h4>
+                        <h4 className="font-bold text-foreground capitalize">{variable}</h4>
                         <p className="text-sm text-muted-foreground mt-1">{alert.message}</p>
                       </div>
                       <span
@@ -187,12 +226,12 @@ export function AlertsTable() {
                     <div className="flex items-center gap-4 text-xs text-muted-foreground mt-2">
                       <div className="flex items-center gap-1">
                         <MapPin className="w-4 h-4" />
-                        <span>Piso {alert.floor}</span>
+                        <span>Piso {alert.floor ?? "N/A"}</span>
                       </div>
                       <div className="flex items-center gap-1">
                         <Clock className="w-4 h-4" />
                         <span>
-                          {new Date(alert.timestamp).toLocaleTimeString("es-ES", {
+                          {ts.toLocaleTimeString("es-ES", {
                             hour: "2-digit",
                             minute: "2-digit",
                           })}
@@ -205,7 +244,7 @@ export function AlertsTable() {
                   <div className="lg:col-span-3 flex items-center">
                     <div className="bg-foreground/5 rounded-lg p-3 w-full">
                       <p className="text-xs font-medium text-muted-foreground mb-1">Recomendación:</p>
-                      <p className="text-sm text-foreground font-medium leading-snug">{alert.recommendation}</p>
+                      <p className="text-sm text-foreground font-medium leading-snug">{recommendation}</p>
                     </div>
                   </div>
                 </div>
