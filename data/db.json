@@ -1,3044 +1,3027 @@
 {
   "readings": [
     {
-      "timestamp": "2025-11-12T04:43:35.377Z",
+      "timestamp": "2025-11-12T19:53:14.936Z",
       "building": "A",
       "floor": 1,
-      "temperature_c": 24.3,
-      "humidity_pct": 47,
-      "energy_kw": 11.95
+      "temperature_c": 20.4,
+      "humidity_pct": 53,
+      "energy_kw": 11.79
     },
     {
-      "timestamp": "2025-11-12T04:48:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 25.9,
-      "humidity_pct": 35,
-      "energy_kw": 14.36
-    },
-    {
-      "timestamp": "2025-11-12T04:53:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 25.4,
-      "humidity_pct": 39,
-      "energy_kw": 7.15
-    },
-    {
-      "timestamp": "2025-11-12T04:58:35.377Z",
+      "timestamp": "2025-11-12T19:58:14.936Z",
       "building": "A",
       "floor": 1,
       "temperature_c": 22.4,
-      "humidity_pct": 50,
-      "energy_kw": 7.49
+      "humidity_pct": 44,
+      "energy_kw": 15.95
     },
     {
-      "timestamp": "2025-11-12T05:03:35.377Z",
+      "timestamp": "2025-11-12T20:03:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 23.1,
+      "humidity_pct": 53,
+      "energy_kw": 13.46
+    },
+    {
+      "timestamp": "2025-11-12T20:08:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 23.8,
+      "humidity_pct": 52,
+      "energy_kw": 14.91
+    },
+    {
+      "timestamp": "2025-11-12T20:13:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 26.4,
+      "humidity_pct": 44,
+      "energy_kw": 11.41
+    },
+    {
+      "timestamp": "2025-11-12T20:18:14.936Z",
       "building": "A",
       "floor": 1,
       "temperature_c": 21.4,
-      "humidity_pct": 47,
-      "energy_kw": 5.1
-    },
-    {
-      "timestamp": "2025-11-12T05:08:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 26.6,
-      "humidity_pct": 37,
-      "energy_kw": 10.99
-    },
-    {
-      "timestamp": "2025-11-12T05:13:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 21.1,
-      "humidity_pct": 47,
-      "energy_kw": 5.72
-    },
-    {
-      "timestamp": "2025-11-12T05:18:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 21.8,
       "humidity_pct": 41,
-      "energy_kw": 15.53
+      "energy_kw": 8.06
     },
     {
-      "timestamp": "2025-11-12T05:23:35.377Z",
+      "timestamp": "2025-11-12T20:23:14.936Z",
       "building": "A",
       "floor": 1,
-      "temperature_c": 26.9,
-      "humidity_pct": 40,
-      "energy_kw": 5.44
+      "temperature_c": 25.5,
+      "humidity_pct": 45,
+      "energy_kw": 17.36
     },
     {
-      "timestamp": "2025-11-12T05:28:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 26.9,
-      "humidity_pct": 44,
-      "energy_kw": 13.44
-    },
-    {
-      "timestamp": "2025-11-12T05:33:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 26.7,
-      "humidity_pct": 50,
-      "energy_kw": 16.7
-    },
-    {
-      "timestamp": "2025-11-12T05:38:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 20.8,
-      "humidity_pct": 46,
-      "energy_kw": 12.94
-    },
-    {
-      "timestamp": "2025-11-12T05:43:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 20.9,
-      "humidity_pct": 39,
-      "energy_kw": 8.94
-    },
-    {
-      "timestamp": "2025-11-12T05:48:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 26.5,
-      "humidity_pct": 44,
-      "energy_kw": 8.12
-    },
-    {
-      "timestamp": "2025-11-12T05:53:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 21.9,
-      "humidity_pct": 49,
-      "energy_kw": 16.42
-    },
-    {
-      "timestamp": "2025-11-12T05:58:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 22.8,
-      "humidity_pct": 39,
-      "energy_kw": 13.8
-    },
-    {
-      "timestamp": "2025-11-12T06:03:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 21.4,
-      "humidity_pct": 49,
-      "energy_kw": 10.64
-    },
-    {
-      "timestamp": "2025-11-12T06:08:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 21,
-      "humidity_pct": 37,
-      "energy_kw": 9.17
-    },
-    {
-      "timestamp": "2025-11-12T06:13:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 23.2,
-      "humidity_pct": 50,
-      "energy_kw": 17.03
-    },
-    {
-      "timestamp": "2025-11-12T06:18:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 24.2,
-      "humidity_pct": 42,
-      "energy_kw": 12.57
-    },
-    {
-      "timestamp": "2025-11-12T06:23:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 21.4,
-      "humidity_pct": 49,
-      "energy_kw": 14.21
-    },
-    {
-      "timestamp": "2025-11-12T06:28:35.377Z",
+      "timestamp": "2025-11-12T20:28:14.936Z",
       "building": "A",
       "floor": 1,
       "temperature_c": 22.3,
-      "humidity_pct": 51,
-      "energy_kw": 7.16
+      "humidity_pct": 35,
+      "energy_kw": 15.43
     },
     {
-      "timestamp": "2025-11-12T06:33:35.377Z",
+      "timestamp": "2025-11-12T20:33:14.936Z",
       "building": "A",
       "floor": 1,
-      "temperature_c": 23.7,
-      "humidity_pct": 39,
-      "energy_kw": 11.61
-    },
-    {
-      "timestamp": "2025-11-12T06:38:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 23.9,
-      "humidity_pct": 46,
-      "energy_kw": 14.92
-    },
-    {
-      "timestamp": "2025-11-12T06:43:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 24.9,
-      "humidity_pct": 40,
-      "energy_kw": 17.85
-    },
-    {
-      "timestamp": "2025-11-12T06:48:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 23.8,
-      "humidity_pct": 49,
-      "energy_kw": 10.5
-    },
-    {
-      "timestamp": "2025-11-12T06:53:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 21.8,
-      "humidity_pct": 37,
-      "energy_kw": 9.85
-    },
-    {
-      "timestamp": "2025-11-12T06:58:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 25.5,
-      "humidity_pct": 48,
-      "energy_kw": 17.84
-    },
-    {
-      "timestamp": "2025-11-12T07:03:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 24.8,
-      "humidity_pct": 52,
-      "energy_kw": 10.69
-    },
-    {
-      "timestamp": "2025-11-12T07:08:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 23.5,
+      "temperature_c": 25.2,
       "humidity_pct": 50,
-      "energy_kw": 7.13
+      "energy_kw": 13.13
     },
     {
-      "timestamp": "2025-11-12T07:13:35.377Z",
+      "timestamp": "2025-11-12T20:38:14.936Z",
       "building": "A",
       "floor": 1,
-      "temperature_c": 22,
+      "temperature_c": 25.1,
+      "humidity_pct": 45,
+      "energy_kw": 12.22
+    },
+    {
+      "timestamp": "2025-11-12T20:43:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 25.6,
+      "humidity_pct": 54,
+      "energy_kw": 15.09
+    },
+    {
+      "timestamp": "2025-11-12T20:48:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 20.7,
+      "humidity_pct": 48,
+      "energy_kw": 16.02
+    },
+    {
+      "timestamp": "2025-11-12T20:53:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 26.7,
+      "humidity_pct": 40,
+      "energy_kw": 6.49
+    },
+    {
+      "timestamp": "2025-11-12T20:58:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 20.4,
       "humidity_pct": 39,
-      "energy_kw": 7.4
+      "energy_kw": 12.69
     },
     {
-      "timestamp": "2025-11-12T07:18:35.377Z",
+      "timestamp": "2025-11-12T21:03:14.936Z",
       "building": "A",
       "floor": 1,
-      "temperature_c": 21.9,
-      "humidity_pct": 51,
-      "energy_kw": 6.41
+      "temperature_c": 22.4,
+      "humidity_pct": 53,
+      "energy_kw": 8.9
     },
     {
-      "timestamp": "2025-11-12T07:23:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 24.1,
-      "humidity_pct": 52,
-      "energy_kw": 14.35
-    },
-    {
-      "timestamp": "2025-11-12T07:28:35.377Z",
+      "timestamp": "2025-11-12T21:08:14.936Z",
       "building": "A",
       "floor": 1,
       "temperature_c": 24.7,
-      "humidity_pct": 44,
-      "energy_kw": 5.44
+      "humidity_pct": 37,
+      "energy_kw": 6.22
     },
     {
-      "timestamp": "2025-11-12T07:33:35.377Z",
+      "timestamp": "2025-11-12T21:13:14.936Z",
       "building": "A",
       "floor": 1,
-      "temperature_c": 24.6,
+      "temperature_c": 26,
       "humidity_pct": 36,
-      "energy_kw": 8.29
+      "energy_kw": 9.31
     },
     {
-      "timestamp": "2025-11-12T07:38:35.377Z",
+      "timestamp": "2025-11-12T21:18:14.936Z",
       "building": "A",
       "floor": 1,
-      "temperature_c": 24.5,
-      "humidity_pct": 41,
-      "energy_kw": 9.67
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 24,
-      "humidity_pct": 39,
-      "energy_kw": 9.04
-    },
-    {
-      "timestamp": "2025-11-12T04:43:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 20.5,
-      "humidity_pct": 50,
-      "energy_kw": 6.16
-    },
-    {
-      "timestamp": "2025-11-12T04:48:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 23.3,
-      "humidity_pct": 50,
-      "energy_kw": 13.78
-    },
-    {
-      "timestamp": "2025-11-12T04:53:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 23.8,
-      "humidity_pct": 43,
-      "energy_kw": 8.74
-    },
-    {
-      "timestamp": "2025-11-12T04:58:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 25.3,
-      "humidity_pct": 54,
-      "energy_kw": 6.05
-    },
-    {
-      "timestamp": "2025-11-12T05:03:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 22.5,
+      "temperature_c": 22.4,
       "humidity_pct": 47,
-      "energy_kw": 12.93
+      "energy_kw": 7.3
     },
     {
-      "timestamp": "2025-11-12T05:08:35.377Z",
+      "timestamp": "2025-11-12T21:23:14.936Z",
       "building": "A",
-      "floor": 2,
-      "temperature_c": 26.5,
-      "humidity_pct": 35,
-      "energy_kw": 12.02
-    },
-    {
-      "timestamp": "2025-11-12T05:13:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 26,
-      "humidity_pct": 45,
-      "energy_kw": 7.34
-    },
-    {
-      "timestamp": "2025-11-12T05:18:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 23.4,
-      "humidity_pct": 36,
-      "energy_kw": 17.87
-    },
-    {
-      "timestamp": "2025-11-12T05:23:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 25.5,
-      "humidity_pct": 45,
-      "energy_kw": 8.04
-    },
-    {
-      "timestamp": "2025-11-12T05:28:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 21.5,
-      "humidity_pct": 36,
-      "energy_kw": 17.02
-    },
-    {
-      "timestamp": "2025-11-12T05:33:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 24.4,
-      "humidity_pct": 48,
-      "energy_kw": 9.67
-    },
-    {
-      "timestamp": "2025-11-12T05:38:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 26,
-      "humidity_pct": 49,
-      "energy_kw": 15.79
-    },
-    {
-      "timestamp": "2025-11-12T05:43:35.377Z",
-      "building": "A",
-      "floor": 2,
+      "floor": 1,
       "temperature_c": 25,
-      "humidity_pct": 42,
-      "energy_kw": 17.55
-    },
-    {
-      "timestamp": "2025-11-12T05:48:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 20.6,
-      "humidity_pct": 47,
-      "energy_kw": 15.13
-    },
-    {
-      "timestamp": "2025-11-12T05:53:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 21,
-      "humidity_pct": 50,
-      "energy_kw": 5.63
-    },
-    {
-      "timestamp": "2025-11-12T05:58:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 21,
-      "humidity_pct": 38,
-      "energy_kw": 8.08
-    },
-    {
-      "timestamp": "2025-11-12T06:03:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 23.3,
       "humidity_pct": 51,
-      "energy_kw": 15.03
+      "energy_kw": 6.61
     },
     {
-      "timestamp": "2025-11-12T06:08:35.377Z",
+      "timestamp": "2025-11-12T21:28:14.936Z",
       "building": "A",
-      "floor": 2,
-      "temperature_c": 23,
-      "humidity_pct": 54,
-      "energy_kw": 16.08
-    },
-    {
-      "timestamp": "2025-11-12T06:13:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 23.9,
-      "humidity_pct": 36,
-      "energy_kw": 16.61
-    },
-    {
-      "timestamp": "2025-11-12T06:18:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 24.6,
-      "humidity_pct": 40,
-      "energy_kw": 11.69
-    },
-    {
-      "timestamp": "2025-11-12T06:23:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 24.1,
-      "humidity_pct": 38,
-      "energy_kw": 8.57
-    },
-    {
-      "timestamp": "2025-11-12T06:28:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 20.5,
-      "humidity_pct": 38,
-      "energy_kw": 6.99
-    },
-    {
-      "timestamp": "2025-11-12T06:33:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 21.3,
-      "humidity_pct": 52,
-      "energy_kw": 6.89
-    },
-    {
-      "timestamp": "2025-11-12T06:38:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 26.5,
-      "humidity_pct": 53,
-      "energy_kw": 16.33
-    },
-    {
-      "timestamp": "2025-11-12T06:43:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 20.4,
-      "humidity_pct": 54,
-      "energy_kw": 8.1
-    },
-    {
-      "timestamp": "2025-11-12T06:48:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 22.5,
-      "humidity_pct": 45,
-      "energy_kw": 15.73
-    },
-    {
-      "timestamp": "2025-11-12T06:53:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 26.5,
-      "humidity_pct": 52,
-      "energy_kw": 7.13
-    },
-    {
-      "timestamp": "2025-11-12T06:58:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 25.3,
-      "humidity_pct": 46,
-      "energy_kw": 15.37
-    },
-    {
-      "timestamp": "2025-11-12T07:03:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 23,
-      "humidity_pct": 41,
-      "energy_kw": 6.67
-    },
-    {
-      "timestamp": "2025-11-12T07:08:35.377Z",
-      "building": "A",
-      "floor": 2,
+      "floor": 1,
       "temperature_c": 22.7,
-      "humidity_pct": 35,
-      "energy_kw": 6.58
+      "humidity_pct": 46,
+      "energy_kw": 17.53
     },
     {
-      "timestamp": "2025-11-12T07:13:35.377Z",
+      "timestamp": "2025-11-12T21:33:14.936Z",
       "building": "A",
-      "floor": 2,
-      "temperature_c": 22.9,
-      "humidity_pct": 55,
-      "energy_kw": 15.56
-    },
-    {
-      "timestamp": "2025-11-12T07:18:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 21.7,
-      "humidity_pct": 36,
-      "energy_kw": 15.98
-    },
-    {
-      "timestamp": "2025-11-12T07:23:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 20.7,
-      "humidity_pct": 39,
-      "energy_kw": 7.64
-    },
-    {
-      "timestamp": "2025-11-12T07:28:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 20.9,
-      "humidity_pct": 51,
-      "energy_kw": 16.98
-    },
-    {
-      "timestamp": "2025-11-12T07:33:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 21.6,
-      "humidity_pct": 51,
-      "energy_kw": 15.39
-    },
-    {
-      "timestamp": "2025-11-12T07:38:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 21.8,
-      "humidity_pct": 44,
-      "energy_kw": 8.7
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": 20.7,
-      "humidity_pct": 49,
-      "energy_kw": 5.82
-    },
-    {
-      "timestamp": "2025-11-12T04:43:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 21.7,
-      "humidity_pct": 47,
-      "energy_kw": 15.27
-    },
-    {
-      "timestamp": "2025-11-12T04:48:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 20.6,
-      "humidity_pct": 43,
-      "energy_kw": 12.29
-    },
-    {
-      "timestamp": "2025-11-12T04:53:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 25,
-      "humidity_pct": 42,
-      "energy_kw": 6.07
-    },
-    {
-      "timestamp": "2025-11-12T04:58:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 22.9,
-      "humidity_pct": 50,
-      "energy_kw": 9.74
-    },
-    {
-      "timestamp": "2025-11-12T05:03:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 26.8,
-      "humidity_pct": 52,
-      "energy_kw": 16.49
-    },
-    {
-      "timestamp": "2025-11-12T05:08:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 22.2,
-      "humidity_pct": 44,
-      "energy_kw": 8.59
-    },
-    {
-      "timestamp": "2025-11-12T05:13:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 21.6,
-      "humidity_pct": 44,
-      "energy_kw": 15.24
-    },
-    {
-      "timestamp": "2025-11-12T05:18:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 25.4,
-      "humidity_pct": 54,
-      "energy_kw": 5.44
-    },
-    {
-      "timestamp": "2025-11-12T05:23:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 20.6,
-      "humidity_pct": 41,
-      "energy_kw": 17.06
-    },
-    {
-      "timestamp": "2025-11-12T05:28:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 21.2,
+      "floor": 1,
+      "temperature_c": 25.3,
       "humidity_pct": 48,
-      "energy_kw": 11.36
+      "energy_kw": 15.48
     },
     {
-      "timestamp": "2025-11-12T05:33:35.377Z",
+      "timestamp": "2025-11-12T21:38:14.936Z",
       "building": "A",
-      "floor": 3,
-      "temperature_c": 26,
-      "humidity_pct": 52,
-      "energy_kw": 9.96
-    },
-    {
-      "timestamp": "2025-11-12T05:38:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 21.6,
-      "humidity_pct": 36,
-      "energy_kw": 17.37
-    },
-    {
-      "timestamp": "2025-11-12T05:43:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 26.3,
+      "floor": 1,
+      "temperature_c": 22,
       "humidity_pct": 48,
       "energy_kw": 10.5
     },
     {
-      "timestamp": "2025-11-12T05:48:35.377Z",
+      "timestamp": "2025-11-12T21:43:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 25.7,
+      "humidity_pct": 46,
+      "energy_kw": 10.73
+    },
+    {
+      "timestamp": "2025-11-12T21:48:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 22.1,
+      "humidity_pct": 42,
+      "energy_kw": 9.04
+    },
+    {
+      "timestamp": "2025-11-12T21:53:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 21.9,
+      "humidity_pct": 38,
+      "energy_kw": 11.21
+    },
+    {
+      "timestamp": "2025-11-12T21:58:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 24.3,
+      "humidity_pct": 41,
+      "energy_kw": 5.24
+    },
+    {
+      "timestamp": "2025-11-12T22:03:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 24,
+      "humidity_pct": 54,
+      "energy_kw": 7.26
+    },
+    {
+      "timestamp": "2025-11-12T22:08:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 20.2,
+      "humidity_pct": 52,
+      "energy_kw": 15.13
+    },
+    {
+      "timestamp": "2025-11-12T22:13:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 21.5,
+      "humidity_pct": 45,
+      "energy_kw": 14.19
+    },
+    {
+      "timestamp": "2025-11-12T22:18:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 27,
+      "humidity_pct": 49,
+      "energy_kw": 16.9
+    },
+    {
+      "timestamp": "2025-11-12T22:23:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 25.4,
+      "humidity_pct": 50,
+      "energy_kw": 13.88
+    },
+    {
+      "timestamp": "2025-11-12T22:28:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 26.9,
+      "humidity_pct": 47,
+      "energy_kw": 9.67
+    },
+    {
+      "timestamp": "2025-11-12T22:33:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 25.1,
+      "humidity_pct": 54,
+      "energy_kw": 11.53
+    },
+    {
+      "timestamp": "2025-11-12T22:38:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 24.2,
+      "humidity_pct": 46,
+      "energy_kw": 16.33
+    },
+    {
+      "timestamp": "2025-11-12T22:43:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 23.1,
+      "humidity_pct": 48,
+      "energy_kw": 8.23
+    },
+    {
+      "timestamp": "2025-11-12T22:48:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 24.4,
+      "humidity_pct": 36,
+      "energy_kw": 12.08
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "building": "A",
+      "floor": 1,
+      "temperature_c": 24.3,
+      "humidity_pct": 49,
+      "energy_kw": 14.81
+    },
+    {
+      "timestamp": "2025-11-12T19:53:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 23.6,
+      "humidity_pct": 44,
+      "energy_kw": 16.52
+    },
+    {
+      "timestamp": "2025-11-12T19:58:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 22.1,
+      "humidity_pct": 41,
+      "energy_kw": 5.65
+    },
+    {
+      "timestamp": "2025-11-12T20:03:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 24.5,
+      "humidity_pct": 47,
+      "energy_kw": 12.48
+    },
+    {
+      "timestamp": "2025-11-12T20:08:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 21.7,
+      "humidity_pct": 54,
+      "energy_kw": 6.83
+    },
+    {
+      "timestamp": "2025-11-12T20:13:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 24,
+      "humidity_pct": 41,
+      "energy_kw": 6.36
+    },
+    {
+      "timestamp": "2025-11-12T20:18:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 26.8,
+      "humidity_pct": 41,
+      "energy_kw": 10.96
+    },
+    {
+      "timestamp": "2025-11-12T20:23:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 21.7,
+      "humidity_pct": 42,
+      "energy_kw": 10.44
+    },
+    {
+      "timestamp": "2025-11-12T20:28:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 22.9,
+      "humidity_pct": 51,
+      "energy_kw": 13.33
+    },
+    {
+      "timestamp": "2025-11-12T20:33:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 22.3,
+      "humidity_pct": 55,
+      "energy_kw": 16.29
+    },
+    {
+      "timestamp": "2025-11-12T20:38:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 26.4,
+      "humidity_pct": 36,
+      "energy_kw": 17.86
+    },
+    {
+      "timestamp": "2025-11-12T20:43:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 22.7,
+      "humidity_pct": 44,
+      "energy_kw": 17.06
+    },
+    {
+      "timestamp": "2025-11-12T20:48:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 21.9,
+      "humidity_pct": 38,
+      "energy_kw": 6.14
+    },
+    {
+      "timestamp": "2025-11-12T20:53:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 23.6,
+      "humidity_pct": 43,
+      "energy_kw": 9.61
+    },
+    {
+      "timestamp": "2025-11-12T20:58:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 25.4,
+      "humidity_pct": 43,
+      "energy_kw": 11.95
+    },
+    {
+      "timestamp": "2025-11-12T21:03:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 20.8,
+      "humidity_pct": 46,
+      "energy_kw": 11.49
+    },
+    {
+      "timestamp": "2025-11-12T21:08:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 23.8,
+      "humidity_pct": 41,
+      "energy_kw": 10.85
+    },
+    {
+      "timestamp": "2025-11-12T21:13:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 21.3,
+      "humidity_pct": 36,
+      "energy_kw": 9.86
+    },
+    {
+      "timestamp": "2025-11-12T21:18:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 25.3,
+      "humidity_pct": 42,
+      "energy_kw": 11.53
+    },
+    {
+      "timestamp": "2025-11-12T21:23:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 23,
+      "humidity_pct": 52,
+      "energy_kw": 10.86
+    },
+    {
+      "timestamp": "2025-11-12T21:28:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 24.3,
+      "humidity_pct": 50,
+      "energy_kw": 10.2
+    },
+    {
+      "timestamp": "2025-11-12T21:33:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 21.8,
+      "humidity_pct": 37,
+      "energy_kw": 16.47
+    },
+    {
+      "timestamp": "2025-11-12T21:38:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 21.3,
+      "humidity_pct": 38,
+      "energy_kw": 7.79
+    },
+    {
+      "timestamp": "2025-11-12T21:43:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 22.6,
+      "humidity_pct": 49,
+      "energy_kw": 5.22
+    },
+    {
+      "timestamp": "2025-11-12T21:48:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 21.7,
+      "humidity_pct": 51,
+      "energy_kw": 11.36
+    },
+    {
+      "timestamp": "2025-11-12T21:53:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 25.5,
+      "humidity_pct": 55,
+      "energy_kw": 16.33
+    },
+    {
+      "timestamp": "2025-11-12T21:58:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 26.9,
+      "humidity_pct": 41,
+      "energy_kw": 15.01
+    },
+    {
+      "timestamp": "2025-11-12T22:03:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 23,
+      "humidity_pct": 41,
+      "energy_kw": 5.87
+    },
+    {
+      "timestamp": "2025-11-12T22:08:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 23.9,
+      "humidity_pct": 54,
+      "energy_kw": 17.93
+    },
+    {
+      "timestamp": "2025-11-12T22:13:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 26.4,
+      "humidity_pct": 47,
+      "energy_kw": 17.77
+    },
+    {
+      "timestamp": "2025-11-12T22:18:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 21.9,
+      "humidity_pct": 50,
+      "energy_kw": 17.09
+    },
+    {
+      "timestamp": "2025-11-12T22:23:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 24.8,
+      "humidity_pct": 43,
+      "energy_kw": 16.18
+    },
+    {
+      "timestamp": "2025-11-12T22:28:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 21,
+      "humidity_pct": 41,
+      "energy_kw": 9.11
+    },
+    {
+      "timestamp": "2025-11-12T22:33:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 20.8,
+      "humidity_pct": 36,
+      "energy_kw": 8.79
+    },
+    {
+      "timestamp": "2025-11-12T22:38:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 21.6,
+      "humidity_pct": 41,
+      "energy_kw": 13.93
+    },
+    {
+      "timestamp": "2025-11-12T22:43:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 26.3,
+      "humidity_pct": 43,
+      "energy_kw": 8.64
+    },
+    {
+      "timestamp": "2025-11-12T22:48:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 25.9,
+      "humidity_pct": 51,
+      "energy_kw": 16.75
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "building": "A",
+      "floor": 2,
+      "temperature_c": 23.4,
+      "humidity_pct": 37,
+      "energy_kw": 16.7
+    },
+    {
+      "timestamp": "2025-11-12T19:53:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 22.4,
+      "humidity_pct": 46,
+      "energy_kw": 17.08
+    },
+    {
+      "timestamp": "2025-11-12T19:58:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 23.5,
+      "humidity_pct": 48,
+      "energy_kw": 15.55
+    },
+    {
+      "timestamp": "2025-11-12T20:03:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 20.5,
+      "humidity_pct": 52,
+      "energy_kw": 13.11
+    },
+    {
+      "timestamp": "2025-11-12T20:08:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 22.7,
+      "humidity_pct": 38,
+      "energy_kw": 5.93
+    },
+    {
+      "timestamp": "2025-11-12T20:13:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 24.1,
+      "humidity_pct": 38,
+      "energy_kw": 15.2
+    },
+    {
+      "timestamp": "2025-11-12T20:18:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 21.5,
+      "humidity_pct": 49,
+      "energy_kw": 17.89
+    },
+    {
+      "timestamp": "2025-11-12T20:23:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 26.4,
+      "humidity_pct": 37,
+      "energy_kw": 17.66
+    },
+    {
+      "timestamp": "2025-11-12T20:28:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 20.3,
+      "humidity_pct": 41,
+      "energy_kw": 7.95
+    },
+    {
+      "timestamp": "2025-11-12T20:33:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 24.5,
+      "humidity_pct": 48,
+      "energy_kw": 8.54
+    },
+    {
+      "timestamp": "2025-11-12T20:38:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 20.5,
+      "humidity_pct": 46,
+      "energy_kw": 7.87
+    },
+    {
+      "timestamp": "2025-11-12T20:43:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 26.1,
+      "humidity_pct": 41,
+      "energy_kw": 11.53
+    },
+    {
+      "timestamp": "2025-11-12T20:48:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 20.3,
+      "humidity_pct": 40,
+      "energy_kw": 13.58
+    },
+    {
+      "timestamp": "2025-11-12T20:53:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 21.5,
+      "humidity_pct": 51,
+      "energy_kw": 14.13
+    },
+    {
+      "timestamp": "2025-11-12T20:58:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 20.8,
+      "humidity_pct": 45,
+      "energy_kw": 9.17
+    },
+    {
+      "timestamp": "2025-11-12T21:03:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 20.3,
+      "humidity_pct": 36,
+      "energy_kw": 8.62
+    },
+    {
+      "timestamp": "2025-11-12T21:08:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 24.2,
+      "humidity_pct": 39,
+      "energy_kw": 17.39
+    },
+    {
+      "timestamp": "2025-11-12T21:13:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 23.4,
+      "humidity_pct": 47,
+      "energy_kw": 16.87
+    },
+    {
+      "timestamp": "2025-11-12T21:18:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 23.5,
+      "humidity_pct": 53,
+      "energy_kw": 12
+    },
+    {
+      "timestamp": "2025-11-12T21:23:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 25.3,
+      "humidity_pct": 47,
+      "energy_kw": 5.32
+    },
+    {
+      "timestamp": "2025-11-12T21:28:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 22.1,
+      "humidity_pct": 35,
+      "energy_kw": 17.94
+    },
+    {
+      "timestamp": "2025-11-12T21:33:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 26.7,
+      "humidity_pct": 51,
+      "energy_kw": 13.92
+    },
+    {
+      "timestamp": "2025-11-12T21:38:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 23.3,
+      "humidity_pct": 38,
+      "energy_kw": 6.97
+    },
+    {
+      "timestamp": "2025-11-12T21:43:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 23,
+      "humidity_pct": 54,
+      "energy_kw": 17.78
+    },
+    {
+      "timestamp": "2025-11-12T21:48:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 24.7,
+      "humidity_pct": 42,
+      "energy_kw": 13.17
+    },
+    {
+      "timestamp": "2025-11-12T21:53:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 24.1,
+      "humidity_pct": 46,
+      "energy_kw": 8.26
+    },
+    {
+      "timestamp": "2025-11-12T21:58:14.936Z",
       "building": "A",
       "floor": 3,
       "temperature_c": 21.3,
-      "humidity_pct": 43,
-      "energy_kw": 8.7
+      "humidity_pct": 49,
+      "energy_kw": 17.37
     },
     {
-      "timestamp": "2025-11-12T05:53:35.377Z",
+      "timestamp": "2025-11-12T22:03:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 24.3,
+      "humidity_pct": 48,
+      "energy_kw": 7.71
+    },
+    {
+      "timestamp": "2025-11-12T22:08:14.936Z",
       "building": "A",
       "floor": 3,
       "temperature_c": 24.2,
       "humidity_pct": 46,
-      "energy_kw": 13.86
+      "energy_kw": 13.93
     },
     {
-      "timestamp": "2025-11-12T05:58:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 24.4,
-      "humidity_pct": 43,
-      "energy_kw": 9.66
-    },
-    {
-      "timestamp": "2025-11-12T06:03:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 20.1,
-      "humidity_pct": 39,
-      "energy_kw": 5.56
-    },
-    {
-      "timestamp": "2025-11-12T06:08:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 26.9,
-      "humidity_pct": 36,
-      "energy_kw": 6.69
-    },
-    {
-      "timestamp": "2025-11-12T06:13:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 24.8,
-      "humidity_pct": 46,
-      "energy_kw": 15.31
-    },
-    {
-      "timestamp": "2025-11-12T06:18:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 24.7,
-      "humidity_pct": 51,
-      "energy_kw": 12.67
-    },
-    {
-      "timestamp": "2025-11-12T06:23:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 26,
-      "humidity_pct": 55,
-      "energy_kw": 14.67
-    },
-    {
-      "timestamp": "2025-11-12T06:28:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 25.7,
-      "humidity_pct": 52,
-      "energy_kw": 7.58
-    },
-    {
-      "timestamp": "2025-11-12T06:33:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 21.8,
-      "humidity_pct": 43,
-      "energy_kw": 17.78
-    },
-    {
-      "timestamp": "2025-11-12T06:38:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 21.8,
-      "humidity_pct": 47,
-      "energy_kw": 11.88
-    },
-    {
-      "timestamp": "2025-11-12T06:43:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 25.5,
-      "humidity_pct": 48,
-      "energy_kw": 17.43
-    },
-    {
-      "timestamp": "2025-11-12T06:48:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 22.8,
-      "humidity_pct": 43,
-      "energy_kw": 17.5
-    },
-    {
-      "timestamp": "2025-11-12T06:53:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 23.3,
-      "humidity_pct": 47,
-      "energy_kw": 9.05
-    },
-    {
-      "timestamp": "2025-11-12T06:58:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 27,
-      "humidity_pct": 39,
-      "energy_kw": 10.96
-    },
-    {
-      "timestamp": "2025-11-12T07:03:35.377Z",
+      "timestamp": "2025-11-12T22:13:14.936Z",
       "building": "A",
       "floor": 3,
       "temperature_c": 26.1,
-      "humidity_pct": 52,
-      "energy_kw": 8.66
+      "humidity_pct": 36,
+      "energy_kw": 11.33
     },
     {
-      "timestamp": "2025-11-12T07:08:35.377Z",
+      "timestamp": "2025-11-12T22:18:14.936Z",
       "building": "A",
       "floor": 3,
-      "temperature_c": 26,
-      "humidity_pct": 48,
-      "energy_kw": 15.41
+      "temperature_c": 22.1,
+      "humidity_pct": 42,
+      "energy_kw": 14.87
     },
     {
-      "timestamp": "2025-11-12T07:13:35.377Z",
+      "timestamp": "2025-11-12T22:23:14.936Z",
       "building": "A",
       "floor": 3,
-      "temperature_c": 21.3,
+      "temperature_c": 23.7,
+      "humidity_pct": 38,
+      "energy_kw": 12.91
+    },
+    {
+      "timestamp": "2025-11-12T22:28:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 25,
+      "humidity_pct": 51,
+      "energy_kw": 5.4
+    },
+    {
+      "timestamp": "2025-11-12T22:33:14.936Z",
+      "building": "A",
+      "floor": 3,
+      "temperature_c": 22.5,
       "humidity_pct": 41,
-      "energy_kw": 10.55
+      "energy_kw": 15.84
     },
     {
-      "timestamp": "2025-11-12T07:18:35.377Z",
+      "timestamp": "2025-11-12T22:38:14.936Z",
       "building": "A",
       "floor": 3,
-      "temperature_c": 21.8,
-      "humidity_pct": 37,
-      "energy_kw": 8.36
+      "temperature_c": 23.3,
+      "humidity_pct": 36,
+      "energy_kw": 13.24
     },
     {
-      "timestamp": "2025-11-12T07:23:35.377Z",
+      "timestamp": "2025-11-12T22:43:14.936Z",
       "building": "A",
       "floor": 3,
-      "temperature_c": 25.1,
-      "humidity_pct": 40,
-      "energy_kw": 15.36
+      "temperature_c": 24.1,
+      "humidity_pct": 50,
+      "energy_kw": 15.93
     },
     {
-      "timestamp": "2025-11-12T07:28:35.377Z",
+      "timestamp": "2025-11-12T22:48:14.936Z",
       "building": "A",
       "floor": 3,
       "temperature_c": 25.7,
-      "humidity_pct": 49,
-      "energy_kw": 12.67
+      "humidity_pct": 52,
+      "energy_kw": 13.05
     },
     {
-      "timestamp": "2025-11-12T07:33:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "building": "A",
       "floor": 3,
-      "temperature_c": 25.8,
-      "humidity_pct": 50,
-      "energy_kw": 17.84
-    },
-    {
-      "timestamp": "2025-11-12T07:38:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 20.1,
-      "humidity_pct": 53,
-      "energy_kw": 16.51
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": 20.8,
-      "humidity_pct": 51,
-      "energy_kw": 15.8
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.530Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.813Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.910Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.979Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:36.290Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:36.480Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:36.595Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:36.920Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:37.043Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:37.249Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:37.534Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:37.629Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:37.825Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:38.111Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:38.163Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:38.309Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:38.608Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:38.864Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:38.978Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:39.161Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:39.276Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:39.502Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:39.683Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:39.880Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:40.014Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:40.257Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:40.376Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:40.576Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:40.895Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:41.042Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:41.131Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:41.332Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:41.478Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:41.724Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:41.975Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:42.225Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:42.392Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:42.895Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:43.074Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:43.300Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:43.612Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:43.712Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:43.895Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:44.108Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:44.261Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:44.472Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:44.794Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:44.953Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:45.080Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:45.407Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:45.610Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:45.782Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:46.159Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:46.392Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:46.565Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:46.847Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:46.973Z",
-      "building": "A",
-      "floor": 2,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:43:47.424Z",
-      "building": "A",
-      "floor": 3,
-      "temperature_c": null,
-      "humidity_pct": null,
-      "energy_kw": null
-    },
-    {
-      "timestamp": "2025-11-12T07:44:31.207Z",
-      "building": "A",
-      "floor": 1,
-      "temperature_c": 220,
+      "temperature_c": 20.9,
       "humidity_pct": 45,
-      "energy_kw": 50.5
+      "energy_kw": 8.79
     }
   ],
   "predictions": [
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 20.9,
-      "predicted_humidity": 39,
-      "predicted_energy": 8.94,
+      "predicted_temp": 26.7,
+      "predicted_humidity": 40,
+      "predicted_energy": 6.49,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "predicted_temp": 362.5000000000001,
-      "predicted_humidity": 100,
-      "predicted_energy": 8.103499999999999,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 51.9,
-      "predicted_humidity": 100,
-      "predicted_energy": 10.602000000000002,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 29.400000000000137,
-      "predicted_humidity": 69,
-      "predicted_energy": 11.229,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 5.199999999999996,
-      "predicted_humidity": 100,
-      "predicted_energy": 11.0048,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": -2.8285714285715855,
-      "predicted_humidity": 28.42857142857143,
-      "predicted_energy": 10.622583333333333,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 13.342857142857058,
-      "predicted_humidity": 90.71428571428572,
-      "predicted_energy": 11.416285714285713,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 25.985714285714447,
-      "predicted_humidity": 59.85714285714286,
-      "predicted_energy": 11.481937499999999,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 17.30000000000004,
-      "predicted_humidity": 83,
-      "predicted_energy": 11.706111111111111,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 18.372727272727275,
-      "predicted_humidity": 97.9090909090909,
-      "predicted_energy": 11.2157,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 16.863636363636363,
-      "predicted_humidity": 43,
-      "predicted_energy": 11.198772727272727,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 35.17272727272727,
-      "predicted_humidity": 50,
-      "predicted_energy": 11.446708333333332,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 41.04545454545455,
-      "predicted_humidity": 42.90909090909091,
-      "predicted_energy": 11.870615384615384,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 42.63636363636364,
-      "predicted_humidity": 46.81818181818182,
-      "predicted_energy": 11.735214285714285,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 30.454545454545325,
-      "predicted_humidity": 23.18181818181818,
-      "predicted_energy": 11.576699999999999,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 34.19090909090909,
-      "predicted_humidity": 19.272727272727273,
-      "predicted_energy": 11.912406249999998,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 36.76363636363623,
-      "predicted_humidity": 65.45454545454545,
-      "predicted_energy": 11.80905882352941,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 37.31818181818156,
-      "predicted_humidity": 65.63636363636364,
-      "predicted_energy": 11.529305555555554,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 22.072727272727274,
-      "predicted_humidity": 43,
-      "predicted_energy": 11.292499999999999,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 11.063636363636363,
-      "predicted_humidity": 97.9090909090909,
-      "predicted_energy": 11.03235,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 15.445454545454545,
-      "predicted_humidity": 97.0909090909091,
-      "predicted_energy": 11.289325,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 20.7,
-      "predicted_humidity": 79.63636363636364,
-      "predicted_energy": 11.162024999999998,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 28.34545454545468,
-      "predicted_humidity": 13.454545454545457,
-      "predicted_energy": 10.77585,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 31.481818181818312,
-      "predicted_humidity": 15.545454545454543,
-      "predicted_energy": 10.579674999999998,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 1,
-      "predicted_temp": 24.072727272727406,
-      "predicted_humidity": 0,
-      "predicted_energy": 10.503674999999998,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 25,
-      "predicted_humidity": 42,
-      "predicted_energy": 17.55,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": -243.3999999999999,
-      "predicted_humidity": 100,
-      "predicted_energy": 15.523,
+      "predicted_temp": -162.30000000000035,
+      "predicted_humidity": 10,
+      "predicted_energy": 192.4900000000001,
       "risk_score": 3
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": -98.99999999999972,
-      "predicted_humidity": 100,
-      "predicted_energy": 12.1315,
-      "risk_score": 2
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": -80.81111111111133,
+      "predicted_humidity": 159,
+      "predicted_energy": 94.17833333333319,
+      "risk_score": 3
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": -48.599999999999795,
-      "predicted_humidity": 0,
-      "predicted_energy": 11.017624999999999,
-      "risk_score": 2
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": -20.319999999999933,
+      "predicted_humidity": 164.95000000000002,
+      "predicted_energy": 23.58400000000002,
+      "risk_score": 3
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 5.300000000000001,
-      "predicted_humidity": 100,
-      "predicted_energy": 11.6698,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 19.742857142857506,
-      "predicted_humidity": 100,
-      "predicted_energy": 12.270833333333332,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 17.731999999999843,
+      "predicted_humidity": 42,
+      "predicted_energy": -3.0303999999999007,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 2,
-      "predicted_temp": 32.04285714285725,
-      "predicted_humidity": 29.571428571428573,
-      "predicted_energy": 12.772071428571428,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 31.277777777777878,
+      "predicted_humidity": 16.523809523809522,
+      "predicted_energy": 4.008571428571445,
       "risk_score": 2
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 40.31428571428588,
-      "predicted_humidity": 8.57142857142857,
-      "predicted_energy": 12.563749999999999,
-      "risk_score": 2
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 22.42499999999992,
+      "predicted_humidity": 60.21428571428571,
+      "predicted_energy": -2.115714285714267,
+      "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 60.45714285714292,
-      "predicted_humidity": 0,
-      "predicted_energy": 11.497374999999998,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 37.20000000000002,
-      "predicted_humidity": 0,
-      "predicted_energy": 10.95772222222222,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 29.700000000000003,
-      "predicted_humidity": 19.272727272727273,
-      "predicted_energy": 10.516499999999999,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 41.6272727272726,
-      "predicted_humidity": 58.81818181818182,
-      "predicted_energy": 10.970772727272726,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 26.555059523809614,
+      "predicted_humidity": 87.97321428571428,
+      "predicted_energy": 0.37782738095243573,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 19.599999999999998,
-      "predicted_humidity": 100,
-      "predicted_energy": 10.697791666666665,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 24.55388888888883,
+      "predicted_humidity": 79.28888888888889,
+      "predicted_energy": 11.05886111111117,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 13.081818181818182,
-      "predicted_humidity": 69.36363636363636,
-      "predicted_energy": 11.024384615384614,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 24.129318181818185,
+      "predicted_humidity": 76.41136363636363,
+      "predicted_energy": 15.471681818181885,
+      "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 24.956249999999983,
+      "predicted_humidity": 71.05681818181819,
+      "predicted_energy": 18.144204545454546,
+      "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 24.680842074592142,
+      "predicted_humidity": 68.26806526806527,
+      "predicted_energy": 20.079688228438265,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 29.663636363636233,
-      "predicted_humidity": 100,
-      "predicted_energy": 10.720749999999997,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 33.59090909090909,
-      "predicted_humidity": 100,
-      "predicted_energy": 10.979466666666665,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 30.81818181818182,
-      "predicted_humidity": 82.81818181818181,
-      "predicted_energy": 10.689281249999999,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 32.518181818181816,
-      "predicted_humidity": 17.545454545454547,
-      "predicted_energy": 10.428205882352941,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 34.75454545454545,
-      "predicted_humidity": 39.36363636363636,
-      "predicted_energy": 10.670083333333332,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 23.53736263736272,
+      "predicted_humidity": 66.22802197802197,
+      "predicted_energy": 21.30870879120882,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 18.136363636363637,
-      "predicted_humidity": 0,
-      "predicted_energy": 10.907499999999997,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 23.21274725274729,
+      "predicted_humidity": 63.09725274725275,
+      "predicted_energy": 21.306708791208838,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 0.7727272727274048,
-      "predicted_humidity": 0,
-      "predicted_energy": 10.725024999999999,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": 6.5,
-      "predicted_humidity": 4.454545454545453,
-      "predicted_energy": 10.812899999999997,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": -5.309090909090909,
-      "predicted_humidity": 57.18181818181818,
-      "predicted_energy": 11.276499999999999,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 22.845714285714376,
+      "predicted_humidity": 61.10342261904762,
+      "predicted_energy": 21.10719196428571,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 2,
-      "predicted_temp": -9.436363636363637,
-      "predicted_humidity": 46.18181818181818,
-      "predicted_energy": 11.305949999999996,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 22.242830882352983,
+      "predicted_humidity": 60.304227941176464,
+      "predicted_energy": 20.339659926470603,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 21.351102941176514,
+      "predicted_humidity": 59.02696078431373,
+      "predicted_energy": 19.419791666666672,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 21.37234692122474,
+      "predicted_humidity": 57.98679910560716,
+      "predicted_energy": 19.36368464052287,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 21.39414473684221,
+      "predicted_humidity": 57.45131578947368,
+      "predicted_energy": 19.499868421052632,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 21.907415413533943,
+      "predicted_humidity": 57.3515037593985,
+      "predicted_energy": 19.511896616541385,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 22.588474025974094,
+      "predicted_humidity": 58.497835497835496,
+      "predicted_energy": 19.415357142857157,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 23.103211462450684,
+      "predicted_humidity": 59.577075098814234,
+      "predicted_energy": 20.100201863354037,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 23.435116106719494,
+      "predicted_humidity": 59.793107707509876,
+      "predicted_energy": 20.57135869565216,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 23.969146739130505,
+      "predicted_humidity": 58.74940217391304,
+      "predicted_energy": 20.619875000000004,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "predicted_temp": 24.549692307692347,
+      "predicted_humidity": 58.050384615384615,
+      "predicted_energy": 20.592399999999998,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 2,
-      "predicted_temp": -1.9545454545454533,
-      "predicted_humidity": 92.27272727272728,
-      "predicted_energy": 10.868474999999997,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 22,
-      "predicted_humidity": 50,
-      "predicted_energy": 5,
-      "risk_score": 0
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 21.3,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": 23.6,
       "predicted_humidity": 43,
-      "predicted_energy": 8.7,
+      "predicted_energy": 9.61,
       "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 198.1999999999999,
-      "predicted_humidity": 100,
-      "predicted_energy": 10.716,
-      "risk_score": 2
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 117.39999999999984,
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": 77.59999999999991,
       "predicted_humidity": 43,
-      "predicted_energy": 10.203,
+      "predicted_energy": 79.80999999999989,
+      "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": 14.255555555555556,
+      "predicted_humidity": 72.83333333333334,
+      "predicted_energy": 52.35555555555555,
+      "risk_score": 3
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": -7.119999999999941,
+      "predicted_humidity": 65.75,
+      "predicted_energy": 32.270999999999944,
+      "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": 6.844000000000207,
+      "predicted_humidity": 17.440000000000005,
+      "predicted_energy": 17.797599999999953,
+      "risk_score": 3
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": 5.849206349206298,
+      "predicted_humidity": -10.492063492063245,
+      "predicted_energy": 9.867301587301542,
+      "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": 22.224999999999973,
+      "predicted_humidity": 19.357142857142854,
+      "predicted_energy": 13.600357142857117,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": -0.29999999999986215,
-      "predicted_humidity": 0,
-      "predicted_energy": 8.97275,
-      "risk_score": 2
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": 21.89196428571441,
+      "predicted_humidity": 67.52083333333334,
+      "predicted_energy": 12.190505952380992,
+      "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 69.5,
-      "predicted_humidity": 0,
-      "predicted_energy": 8.4493,
-      "risk_score": 2
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": 21.8816666666668,
+      "predicted_humidity": 60.07222222222222,
+      "predicted_energy": 14.796833333333321,
+      "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 61.31428571428525,
-      "predicted_humidity": 13.42857142857143,
-      "predicted_energy": 9.465166666666667,
-      "risk_score": 2
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": 20.35386363636376,
+      "predicted_humidity": 53.415909090909096,
+      "predicted_energy": 14.275295454545454,
+      "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 54.48571428571407,
-      "predicted_humidity": 87.42857142857142,
-      "predicted_energy": 9.8325,
-      "risk_score": 2
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": 20.24375000000002,
+      "predicted_humidity": 50.30681818181818,
+      "predicted_energy": 11.807670454545418,
+      "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 56.9999999999999,
-      "predicted_humidity": 100,
-      "predicted_energy": 10.3455,
-      "risk_score": 2
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "predicted_temp": 19.726617132867045,
+      "predicted_humidity": 50.970571095571096,
+      "predicted_energy": 10.495965909090952,
+      "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 53.99999999999998,
-      "predicted_humidity": 100,
-      "predicted_energy": 9.99611111111111,
-      "risk_score": 2
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 20.508516483516484,
+      "predicted_humidity": 55.52197802197803,
+      "predicted_energy": 11.222678571428617,
+      "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 34.41818181818169,
-      "predicted_humidity": 96.81818181818181,
-      "predicted_energy": 10.6856,
-      "risk_score": 2
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 21.804670329670458,
+      "predicted_humidity": 60.18406593406594,
+      "predicted_energy": 9.997664835164828,
+      "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 16.490909090909092,
-      "predicted_humidity": 96.45454545454545,
-      "predicted_energy": 10.740181818181817,
-      "risk_score": 2
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 22.353901098901204,
+      "predicted_humidity": 58.291758241758245,
+      "predicted_energy": 10.238818681318662,
+      "risk_score": 0
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 25.60909090909091,
-      "predicted_humidity": 100,
-      "predicted_energy": 11.225041666666664,
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 22.66224702380961,
+      "predicted_humidity": 57.404761904761905,
+      "predicted_energy": 11.759482142857134,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 23.582628676470655,
+      "predicted_humidity": 58.044117647058826,
+      "predicted_energy": 12.953566176470568,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 24.285294117647055,
+      "predicted_humidity": 59.8235294117647,
+      "predicted_energy": 14.984656862745119,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 25.0215170278638,
+      "predicted_humidity": 60.070347437220505,
+      "predicted_energy": 17.646836085311335,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 19.345454545454416,
-      "predicted_humidity": 78.63636363636364,
-      "predicted_energy": 11.640423076923074,
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 25.442894736842117,
+      "predicted_humidity": 58.92368421052631,
+      "predicted_energy": 19.1965065789474,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 1.8818181818179163,
-      "predicted_humidity": 57.90909090909091,
-      "predicted_energy": 11.423071428571427,
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 25.264248120300806,
+      "predicted_humidity": 56.05281954887218,
+      "predicted_energy": 19.476944548872183,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 24.599999999999866,
-      "predicted_humidity": 0,
-      "predicted_energy": 11.355666666666668,
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 24.645779220779257,
+      "predicted_humidity": 53.78950216450217,
+      "predicted_energy": 19.482002164502184,
       "risk_score": 1
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 24.42940429136081,
+      "predicted_humidity": 52.14786843591191,
+      "predicted_energy": 19.607449181253536,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 24.397887845849787,
+      "predicted_humidity": 50.60758399209486,
+      "predicted_energy": 19.527339426877507,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "predicted_temp": 24.16567572463772,
+      "predicted_humidity": 48.7101268115942,
+      "predicted_energy": 19.31412789855076,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
       "floor": 3,
-      "predicted_temp": 31.3,
-      "predicted_humidity": 5.81818181818182,
-      "predicted_energy": 11.160125,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": null,
+      "predicted_humidity": null,
+      "predicted_energy": null,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 20.8,
+      "predicted_humidity": 45,
+      "predicted_energy": 9.17,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 5.800000000000001,
+      "predicted_humidity": -225,
+      "predicted_energy": -7.329999999999917,
       "risk_score": 2
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
+      "timestamp": "2025-11-12T22:53:14.937Z",
       "floor": 3,
-      "predicted_temp": 37.127272727272725,
-      "predicted_humidity": 16,
-      "predicted_energy": 11.364794117647058,
+      "predicted_temp": 49.47222222222228,
+      "predicted_humidity": -107.16666666666666,
+      "predicted_energy": 85.26055555555557,
+      "risk_score": 3
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 68.8150000000002,
+      "predicted_humidity": 0.9500000000000028,
+      "predicted_energy": 130.78850000000008,
+      "risk_score": 3
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 59.231999999999836,
+      "predicted_humidity": 94.4,
+      "predicted_energy": 103.04599999999996,
+      "risk_score": 3
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 54.36349206349223,
+      "predicted_humidity": 136.9047619047619,
+      "predicted_energy": 48.05206349206344,
+      "risk_score": 3
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 54.04642857142855,
+      "predicted_humidity": 106.24999999999974,
+      "predicted_energy": 7.45464285714281,
       "risk_score": 2
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
+      "timestamp": "2025-11-12T22:53:14.937Z",
       "floor": 3,
-      "predicted_temp": 27.227272727272727,
-      "predicted_humidity": 18.454545454545457,
-      "predicted_energy": 11.290222222222223,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 26.381818181818183,
-      "predicted_humidity": 9,
-      "predicted_energy": 11.114,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 26.372727272727275,
-      "predicted_humidity": 0,
-      "predicted_energy": 11.2879,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 23.227272727272727,
-      "predicted_humidity": 27.18181818181818,
-      "predicted_energy": 11.476475000000002,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 31.872727272727275,
-      "predicted_humidity": 60.90909090909091,
-      "predicted_energy": 11.665525000000002,
-      "risk_score": 1
-    },
-    {
-      "timestamp": "2025-11-12T07:43:35.378Z",
-      "floor": 3,
-      "predicted_temp": 5.045454545454547,
-      "predicted_humidity": 85,
-      "predicted_energy": 11.9909,
+      "predicted_temp": 42.91339285714301,
+      "predicted_humidity": 55.96130952380952,
+      "predicted_energy": 32.61098214285714,
       "risk_score": 2
     },
     {
-      "timestamp": "2025-11-12T07:43:35.378Z",
+      "timestamp": "2025-11-12T22:53:14.937Z",
       "floor": 3,
-      "predicted_temp": -9.127272727272725,
-      "predicted_humidity": 100,
-      "predicted_energy": 12.4773,
+      "predicted_temp": 39.6147222222223,
+      "predicted_humidity": 52.013888888888886,
+      "predicted_energy": 26.00300000000003,
       "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 38.06954545454545,
+      "predicted_humidity": 56.56363636363636,
+      "predicted_energy": 25.48406818181818,
+      "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 36.692045454545536,
+      "predicted_humidity": 59.39204545454545,
+      "predicted_energy": 23.2338636363636,
+      "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 35.55524475524471,
+      "predicted_humidity": 60.12019230769231,
+      "predicted_energy": 19.17714452214451,
+      "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 33.94079670329667,
+      "predicted_humidity": 59.07554945054945,
+      "predicted_energy": 17.76100274725276,
+      "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 32.41541208791199,
+      "predicted_humidity": 58.17554945054945,
+      "predicted_energy": 17.200233516483525,
+      "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 31.55766369047619,
+      "predicted_humidity": 59.140922619047615,
+      "predicted_energy": 16.020413690476158,
+      "risk_score": 2
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 30.706158088235266,
+      "predicted_humidity": 57.15165441176471,
+      "predicted_energy": 14.76123161764706,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 29.81274509803921,
+      "predicted_humidity": 56.06985294117648,
+      "predicted_energy": 14.921715686274514,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 29.154975060199483,
+      "predicted_humidity": 53.1812005503956,
+      "predicted_energy": 14.406535947712399,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 28.62348684210521,
+      "predicted_humidity": 51.94342105263158,
+      "predicted_energy": 13.176157894736855,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 28.005836466165302,
+      "predicted_humidity": 50.44962406015038,
+      "predicted_energy": 13.006088345864654,
+      "risk_score": 1
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 27.662716450216394,
+      "predicted_humidity": 48.13311688311689,
+      "predicted_energy": 12.514247835497807,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 27.33773997741385,
+      "predicted_humidity": 46.51256352343309,
+      "predicted_energy": 12.796502682100508,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 27.155187747035562,
+      "predicted_humidity": 45.69145256916996,
+      "predicted_energy": 12.94306818181818,
+      "risk_score": 0
+    },
+    {
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "predicted_temp": 26.633985507246326,
+      "predicted_humidity": 45.63836956521739,
+      "predicted_energy": 12.883357608695631,
+      "risk_score": 0
     }
   ],
   "alerts": [
     {
-      "id": "1-1762924715377-energy-high",
-      "timestamp": "2025-11-12T05:18:35.377Z",
+      "id": "019c6860-7c92-4f5c-ae7c-c46349a472f3",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "energy",
+      "variable": "general",
       "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 1: Consuming 15.53 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762925615377-energy-high",
-      "timestamp": "2025-11-12T05:33:35.377Z",
+      "id": "396e0e76-43b4-40b5-9363-9fbefe0c468f",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "energy",
+      "variable": "general",
       "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 1: Consuming 16.70 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762926515377-pred-temp",
-      "timestamp": "2025-11-12T06:48:35.377Z",
+      "id": "1ad3c3a3-852b-4492-9730-28ab3153ef1a",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "temperature",
+      "variable": "general",
       "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 1: Predicted to reach 362.5°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762926815377-energy-high",
-      "timestamp": "2025-11-12T05:53:35.377Z",
+      "id": "c6dedc4d-4ecf-45e7-b7f4-8139113e655a",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "energy",
+      "variable": "general",
       "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 1: Consuming 16.42 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762926815377-pred-temp",
-      "timestamp": "2025-11-12T06:53:35.377Z",
+      "id": "9db31f4d-6693-4311-8a06-4941ca4b4aec",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "temperature",
+      "variable": "general",
       "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 1: Predicted to reach 51.9°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762928015377-energy-high",
-      "timestamp": "2025-11-12T06:13:35.377Z",
+      "id": "ac08237c-97d6-4293-8cc8-e44a72f63b9a",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "energy",
+      "variable": "general",
       "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 1: Consuming 17.03 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762929515377-pred-temp",
-      "timestamp": "2025-11-12T07:38:35.377Z",
+      "id": "17b1ac0f-0e67-44c3-95a1-45873686c1cf",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "temperature",
+      "variable": "general",
       "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 1: Predicted to reach 35.2°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762929815377-energy-high",
-      "timestamp": "2025-11-12T06:43:35.377Z",
+      "id": "1cc6b337-9b53-4617-9b0b-6b077576c30d",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "energy",
+      "variable": "general",
       "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 1: Consuming 17.85 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762929815377-pred-temp",
-      "timestamp": "2025-11-12T07:43:35.377Z",
+      "id": "3ed6e4d8-c77b-4f9e-a7f3-1767cc533793",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "temperature",
+      "variable": "general",
       "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 1: Predicted to reach 41.0°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762930115377-pred-temp",
-      "timestamp": "2025-11-12T07:48:35.377Z",
+      "id": "78085a86-54ae-4a7b-92dd-c4cc55f67029",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "temperature",
+      "variable": "general",
       "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 1: Predicted to reach 42.6°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762930415377-pred-temp",
-      "timestamp": "2025-11-12T07:53:35.377Z",
+      "id": "7b203f19-ccce-4ace-a554-afadbe57a037",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "temperature",
+      "variable": "general",
       "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 1: Predicted to reach 30.5°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762930715377-energy-high",
-      "timestamp": "2025-11-12T06:58:35.377Z",
+      "id": "782ee317-6d73-4e02-b347-db48fd2470d0",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
-      "variable": "energy",
+      "variable": "general",
       "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 1: Consuming 17.84 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
       "resolved": false
     },
     {
-      "id": "1-1762930715377-pred-temp",
-      "timestamp": "2025-11-12T07:58:35.377Z",
-      "floor": 1,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 1: Predicted to reach 34.2°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "1-1762931015377-pred-temp",
-      "timestamp": "2025-11-12T08:03:35.377Z",
-      "floor": 1,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 1: Predicted to reach 36.8°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "1-1762931315377-pred-temp",
-      "timestamp": "2025-11-12T08:08:35.377Z",
-      "floor": 1,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 1: Predicted to reach 37.3°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "1-1762933115377-pred-temp",
-      "timestamp": "2025-11-12T08:38:35.377Z",
-      "floor": 1,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 1: Predicted to reach 31.5°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762924715377-energy-high",
-      "timestamp": "2025-11-12T05:18:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 17.87 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762925315377-energy-high",
-      "timestamp": "2025-11-12T05:28:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 17.02 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762925915377-energy-high",
-      "timestamp": "2025-11-12T05:38:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 15.79 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762926215377-energy-high",
-      "timestamp": "2025-11-12T05:43:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 17.55 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762926515377-energy-high",
-      "timestamp": "2025-11-12T05:48:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 15.13 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762927415377-energy-high",
-      "timestamp": "2025-11-12T06:03:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 15.03 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762927715377-energy-high",
-      "timestamp": "2025-11-12T06:08:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 16.08 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762928015377-hum-jump",
-      "timestamp": "2025-11-12T06:13:35.377Z",
-      "floor": 2,
-      "variable": "humidity",
-      "level": "info",
-      "title": "Humidity Jump",
-      "message": "Sudden humidity change: 54% → 36%",
-      "recommendation": "Inspect occupancy/ventilation events",
-      "resolved": false
-    },
-    {
-      "id": "2-1762928015377-energy-high",
-      "timestamp": "2025-11-12T06:13:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 16.61 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762928015377-pred-temp",
-      "timestamp": "2025-11-12T07:13:35.377Z",
-      "floor": 2,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 2: Predicted to reach 32.0°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762928315377-pred-temp",
-      "timestamp": "2025-11-12T07:18:35.377Z",
-      "floor": 2,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 2: Predicted to reach 40.3°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762928615377-pred-temp",
-      "timestamp": "2025-11-12T07:23:35.377Z",
-      "floor": 2,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 2: Predicted to reach 60.5°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762928915377-pred-temp",
-      "timestamp": "2025-11-12T07:28:35.377Z",
-      "floor": 2,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 2: Predicted to reach 37.2°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762929215377-pred-temp",
-      "timestamp": "2025-11-12T07:33:35.377Z",
-      "floor": 2,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 2: Predicted to reach 29.7°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762929515377-energy-high",
-      "timestamp": "2025-11-12T06:38:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 16.33 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762929515377-pred-temp",
-      "timestamp": "2025-11-12T07:38:35.377Z",
-      "floor": 2,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 2: Predicted to reach 41.6°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762930115377-energy-high",
-      "timestamp": "2025-11-12T06:48:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 15.73 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762930415377-pred-temp",
-      "timestamp": "2025-11-12T07:53:35.377Z",
-      "floor": 2,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 2: Predicted to reach 29.7°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762930715377-energy-high",
-      "timestamp": "2025-11-12T06:58:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 15.37 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762930715377-pred-temp",
-      "timestamp": "2025-11-12T07:58:35.377Z",
-      "floor": 2,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 2: Predicted to reach 33.6°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762931015377-pred-temp",
-      "timestamp": "2025-11-12T08:03:35.377Z",
-      "floor": 2,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 2: Predicted to reach 30.8°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762931315377-pred-temp",
-      "timestamp": "2025-11-12T08:08:35.377Z",
-      "floor": 2,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 2: Predicted to reach 32.5°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762931615377-hum-jump",
-      "timestamp": "2025-11-12T07:13:35.377Z",
-      "floor": 2,
-      "variable": "humidity",
-      "level": "info",
-      "title": "Humidity Jump",
-      "message": "Sudden humidity change: 35% → 55%",
-      "recommendation": "Inspect occupancy/ventilation events",
-      "resolved": false
-    },
-    {
-      "id": "2-1762931615377-energy-high",
-      "timestamp": "2025-11-12T07:13:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 15.56 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762931615377-pred-temp",
-      "timestamp": "2025-11-12T08:13:35.377Z",
-      "floor": 2,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 2: Predicted to reach 34.8°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "2-1762931915377-hum-jump",
-      "timestamp": "2025-11-12T07:18:35.377Z",
-      "floor": 2,
-      "variable": "humidity",
-      "level": "info",
-      "title": "Humidity Jump",
-      "message": "Sudden humidity change: 55% → 36%",
-      "recommendation": "Inspect occupancy/ventilation events",
-      "resolved": false
-    },
-    {
-      "id": "2-1762931915377-energy-high",
-      "timestamp": "2025-11-12T07:18:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 15.98 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762932515377-energy-high",
-      "timestamp": "2025-11-12T07:28:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 16.98 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "2-1762932815377-energy-high",
-      "timestamp": "2025-11-12T07:33:35.377Z",
-      "floor": 2,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 2: Consuming 15.39 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762922615377-energy-high",
-      "timestamp": "2025-11-12T04:43:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 15.27 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762923815377-energy-high",
-      "timestamp": "2025-11-12T05:03:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 16.49 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762924415377-energy-high",
-      "timestamp": "2025-11-12T05:13:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 15.24 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762925015377-energy-high",
-      "timestamp": "2025-11-12T05:23:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 17.06 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762925915377-energy-high",
-      "timestamp": "2025-11-12T05:38:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 17.37 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762926815377-pred-temp",
-      "timestamp": "2025-11-12T06:53:35.377Z",
-      "floor": 3,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 3: Predicted to reach 198.2°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "3-1762927115377-pred-temp",
-      "timestamp": "2025-11-12T06:58:35.377Z",
-      "floor": 3,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 3: Predicted to reach 117.4°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "3-1762927715377-pred-temp",
-      "timestamp": "2025-11-12T07:08:35.377Z",
-      "floor": 3,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 3: Predicted to reach 69.5°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "3-1762928015377-energy-high",
-      "timestamp": "2025-11-12T06:13:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 15.31 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762928015377-pred-temp",
-      "timestamp": "2025-11-12T07:13:35.377Z",
-      "floor": 3,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 3: Predicted to reach 61.3°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "3-1762928315377-pred-temp",
-      "timestamp": "2025-11-12T07:18:35.377Z",
-      "floor": 3,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 3: Predicted to reach 54.5°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "3-1762928615377-pred-temp",
-      "timestamp": "2025-11-12T07:23:35.377Z",
-      "floor": 3,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 3: Predicted to reach 57.0°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "3-1762928915377-pred-temp",
-      "timestamp": "2025-11-12T07:28:35.377Z",
-      "floor": 3,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 3: Predicted to reach 54.0°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "3-1762929215377-energy-high",
-      "timestamp": "2025-11-12T06:33:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 17.78 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762929215377-pred-temp",
-      "timestamp": "2025-11-12T07:33:35.377Z",
-      "floor": 3,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 3: Predicted to reach 34.4°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "3-1762929815377-energy-high",
-      "timestamp": "2025-11-12T06:43:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 17.43 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762930115377-energy-high",
-      "timestamp": "2025-11-12T06:48:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 17.50 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762931015377-pred-temp",
-      "timestamp": "2025-11-12T08:03:35.377Z",
-      "floor": 3,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 3: Predicted to reach 31.3°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "3-1762931315377-energy-high",
-      "timestamp": "2025-11-12T07:08:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 15.41 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762931315377-pred-temp",
-      "timestamp": "2025-11-12T08:08:35.377Z",
-      "floor": 3,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 3: Predicted to reach 37.1°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "3-1762932215377-energy-high",
-      "timestamp": "2025-11-12T07:23:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 15.36 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762932815377-energy-high",
-      "timestamp": "2025-11-12T07:33:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 17.84 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762932815377-pred-temp",
-      "timestamp": "2025-11-12T08:33:35.377Z",
-      "floor": 3,
-      "variable": "temperature",
-      "level": "warning",
-      "title": "Predicted Temperature Spike",
-      "message": "Floor 3: Predicted to reach 31.9°C in 60 min",
-      "recommendation": "Preemptively adjust cooling; expected high occupancy or solar gain",
-      "resolved": false
-    },
-    {
-      "id": "3-1762933115377-energy-high",
-      "timestamp": "2025-11-12T07:38:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 16.51 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "3-1762933415377-energy-high",
-      "timestamp": "2025-11-12T07:43:35.377Z",
-      "floor": 3,
-      "variable": "energy",
-      "level": "warning",
-      "title": "High Energy Consumption",
-      "message": "Floor 3: Consuming 15.80 kW",
-      "recommendation": "Redistribute load to other floors or reduce HVAC intensity",
-      "resolved": false
-    },
-    {
-      "id": "f00d61a5-a403-4e8d-a28a-3df1a91a93e5",
-      "timestamp": "2025-11-12T07:44:31.207Z",
+      "id": "a7acb665-23cb-4e48-bbb2-ded2a8689be3",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 1,
       "variable": "general",
       "level": "critical",
-      "title": "Alerta CRÍTICA",
-      "message": "Temp: 220.0°C (critical) · Humedad: 45% (ok) · Energía: 50.5 kW (critical)",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈-162.3°C, H≈10%, E≈192.5 kW).",
+      "recommendation": "Subir setpoint del HVAC y reducir ventilación fría. Revisar sobrecarga de equipos y perfiles de uso.",
       "resolved": false
     },
     {
-      "id": "43c5d9b0-d18d-476b-af03-1cf35bee3adc",
+      "id": "bdc49409-44f5-4624-b1d9-673dbba0bf80",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "temperature",
+      "level": "critical",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -6.3°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "69f15970-9eec-4c08-9217-890dd6ff1999",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈-80.8°C, H≈159%, E≈94.2 kW).",
+      "recommendation": "Subir setpoint del HVAC y reducir ventilación fría. Activar deshumidificación o revisar filtraciones. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "c6106f99-dd48-440f-a04c-69acf1507afc",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈-20.3°C, H≈165%, E≈23.6 kW).",
+      "recommendation": "Subir setpoint del HVAC y reducir ventilación fría. Activar deshumidificación o revisar filtraciones. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "38cf92b5-c206-40b3-9355-9a6f95a343f4",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈17.7°C, H≈42%, E≈-3.0 kW).",
+      "recommendation": "Subir setpoint del HVAC y reducir ventilación fría.",
+      "resolved": false
+    },
+    {
+      "id": "89a81576-95cc-405c-a148-b7063d345993",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈31.3°C, H≈17%, E≈4.0 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación.",
+      "resolved": false
+    },
+    {
+      "id": "6f2b76a0-c1ba-4a7b-b28c-4d5afac1f4bc",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -3.6°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "c35cb2e7-4d48-44ac-84e6-64742ede5d1a",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈26.6°C, H≈88%, E≈0.4 kW).",
+      "recommendation": "Activar deshumidificación o revisar filtraciones.",
+      "resolved": false
+    },
+    {
+      "id": "1ca08279-88a8-45f3-86c2-b38ad3c72ad5",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈24.6°C, H≈79%, E≈11.1 kW).",
+      "recommendation": "Activar deshumidificación o revisar filtraciones.",
+      "resolved": false
+    },
+    {
+      "id": "1f3e4e08-9de8-4bbd-bab6-c9b8b606588e",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈24.1°C, H≈76%, E≈15.5 kW).",
+      "recommendation": "Activar deshumidificación o revisar filtraciones. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "d6b380fe-f939-4c83-b403-751dcf097ffe",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -3.3°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "c5dd2a7b-f2e5-40e2-8335-90e3b90abe12",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈25.0°C, H≈71%, E≈18.1 kW).",
+      "recommendation": "Activar deshumidificación o revisar filtraciones. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "99d80398-6be3-4ccc-9416-d7d121f0f938",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de 3.7°C respecto a la última lectura.",
+      "recommendation": "Verificar carga térmica (ocupación/solar).",
+      "resolved": false
+    },
+    {
+      "id": "506cd836-8829-4257-b1c3-006a361ba3ce",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈24.7°C, H≈68%, E≈20.1 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "ca0232d8-20d8-40b3-9bc1-de31e5f6a1e4",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -3.6°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "0ce6d1a2-88be-4ced-a5c6-a4eb7a92f8cf",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈23.5°C, H≈66%, E≈21.3 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "a3e39f57-8798-42d9-9f83-c810323b826d",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈23.2°C, H≈63%, E≈21.3 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "8b6a36de-23cb-4ef7-ae12-9de606e5c2af",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈22.8°C, H≈61%, E≈21.1 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "91fa57c4-efc9-4f6f-bced-ae4082da42c7",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈22.2°C, H≈60%, E≈20.3 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "3add276d-aaf5-4ca7-b0d8-8234363818d2",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -3.8°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "3d68c429-15e6-4488-b782-61ecb53f5d7f",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈21.4°C, H≈59%, E≈19.4 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "311eb3ff-5df9-48a8-9a63-5ba249eed277",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈21.4°C, H≈58%, E≈19.4 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "ff231af5-01f1-4385-a188-8d62123e844f",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "temperature",
+      "level": "critical",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de 5.5°C respecto a la última lectura.",
+      "recommendation": "Verificar carga térmica (ocupación/solar).",
+      "resolved": false
+    },
+    {
+      "id": "c0893310-fbdf-4d5c-9480-23dc6292e9c2",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈21.4°C, H≈57%, E≈19.5 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "454a43fe-a743-4795-a0da-4d0dc7c1119d",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈21.9°C, H≈57%, E≈19.5 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "5ff63cb3-6426-4f71-a920-ddf83e7d617b",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈22.6°C, H≈58%, E≈19.4 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "b81d3715-79f2-4fe9-b4fd-c298fa8cd0ed",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈23.1°C, H≈60%, E≈20.1 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "99d21d34-97c5-44bc-8bc4-576c84213a65",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈23.4°C, H≈60%, E≈20.6 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "b737efca-e090-43d2-902d-db27e7fe8c91",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈24.0°C, H≈59%, E≈20.6 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "25c2cc48-bed3-4fc7-90a6-1c7b377f60fc",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 1,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈24.5°C, H≈58%, E≈20.6 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "5c5ab2a5-673b-4006-a0fe-2f5d8727fafa",
+      "timestamp": "2025-11-12T22:53:14.936Z",
       "floor": 2,
-      "type": "High Temperature",
-      "message": "220°C",
-      "severity": "critical",
-      "timestamp": "2025-11-12T08:03:30.661Z"
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "58f5456a-6db1-4c6a-947d-98c8c36b80fb",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "19818bfe-f889-4679-9f98-8d320df57628",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "e93c303b-ff55-4642-8701-342f42b63309",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "b98b7e32-a340-4dab-9e18-a143b869e6e3",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "96ffc3a4-2b31-48a3-b397-ef3cd67d3f3f",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "091c60fa-962a-4367-937d-3eff162c6324",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "e303ee4a-8c75-43a4-a129-15dd6737e399",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "6c874a1a-982a-42f6-8e5b-1ba3a39c3bac",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "6569c82f-8ecb-455f-9100-6c08479b08cd",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "0519400d-0474-448c-a67e-a0dd599b4ecb",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "aa499aef-e92b-42bb-b597-f05eefbd82f2",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "6cc8e685-4fd1-4c66-8ca0-bc0a9a5b7a0f",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈77.6°C, H≈43%, E≈79.8 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "7be15ef2-0d9d-45c8-ba2d-4f9c583f86fe",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈14.3°C, H≈73%, E≈52.4 kW).",
+      "recommendation": "Subir setpoint del HVAC y reducir ventilación fría. Activar deshumidificación o revisar filtraciones. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "4e58a3db-5413-46bf-81e1-77a461c09abc",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -4.6°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "ba9791f4-d8b6-4295-889e-b1a48b0f4e84",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈-7.1°C, H≈66%, E≈32.3 kW).",
+      "recommendation": "Subir setpoint del HVAC y reducir ventilación fría. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "e702a510-7410-4c44-b79a-84ffbf306caf",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de 3.0°C respecto a la última lectura.",
+      "recommendation": "Verificar carga térmica (ocupación/solar).",
+      "resolved": false
+    },
+    {
+      "id": "f1d19ba3-5f3a-4201-9acb-73e9275bb9d1",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈6.8°C, H≈17%, E≈17.8 kW).",
+      "recommendation": "Subir setpoint del HVAC y reducir ventilación fría. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "6c7c7a1c-f32c-4074-9690-235b24a15ebf",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈5.8°C, H≈-10%, E≈9.9 kW).",
+      "recommendation": "Subir setpoint del HVAC y reducir ventilación fría.",
+      "resolved": false
+    },
+    {
+      "id": "661de02a-ddf8-4377-b4e8-1928dc2f3626",
+      "timestamp": "2025-11-12T22:53:14.936Z",
+      "floor": 2,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de 4.0°C respecto a la última lectura.",
+      "recommendation": "Verificar carga térmica (ocupación/solar).",
+      "resolved": false
+    },
+    {
+      "id": "4e70ca70-2d5a-4298-add1-347ef4417feb",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de 3.8°C respecto a la última lectura.",
+      "recommendation": "Verificar carga térmica (ocupación/solar).",
+      "resolved": false
+    },
+    {
+      "id": "f217e391-f1ac-4a70-abc5-693335f6a38b",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -3.9°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "dbf902dc-b3d7-484b-a7a6-9599129e841e",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -4.5°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "cf8c0bfa-097b-4a19-8fcb-2b673f4f1d70",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈25.0°C, H≈60%, E≈17.6 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "4880de0a-5776-42a0-bb30-27634237ed33",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈25.4°C, H≈59%, E≈19.2 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "a49afb76-dfcc-47fd-8fab-1053276b1aca",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -3.8°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "72ca4427-8de5-47df-9546-2426d705cce2",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈25.3°C, H≈56%, E≈19.5 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "c7270797-1d42-41c7-9a27-f02967a3c450",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈24.6°C, H≈54%, E≈19.5 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "b8fd9634-3c2b-4055-8393-430c5651ce0f",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈24.4°C, H≈52%, E≈19.6 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "7921b34f-52e7-4589-938f-a78615cbaba8",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de 4.7°C respecto a la última lectura.",
+      "recommendation": "Verificar carga térmica (ocupación/solar).",
+      "resolved": false
+    },
+    {
+      "id": "f77a8c83-7db8-4d2a-8c44-d91763e0e3de",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈24.4°C, H≈51%, E≈19.5 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "8fd5bfff-ae5a-43a3-a36b-b05edd37113b",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 2,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈24.2°C, H≈49%, E≈19.3 kW).",
+      "recommendation": "Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "31658cf2-6996-4513-a605-d2b0b0e19a08",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "a2e94ada-3760-4b3c-94bf-71a375162d89",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "b00a02d1-8ac3-4cf8-a102-19d9002f17b4",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "0f8188d7-0efa-4055-8e4a-89cd8f0213ca",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "7f294991-05bd-459b-9ce0-5311f2e98e45",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "2675b168-5f23-4bee-a4bb-682919fe27d3",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "87da0bbf-bb34-481d-b66b-b1903483b4b4",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "7c1fda79-a2b2-4d74-a329-970899de3b33",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "236c8ec4-b2ba-454e-b41a-3acd300f5c5b",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "20007d8e-114b-4de8-81d0-a5ef76e4082f",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "ccfa3c1b-74f3-4dd1-ad53-32e5fc0c693d",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "d8360e2d-be14-4259-a43b-57001cfe1686",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "33768a60-08ed-4f5f-9c1c-4a104c46eb29",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈NaN°C, H≈NaN%, E≈NaN kW).",
+      "recommendation": "Verificar sensor de temperatura.",
+      "resolved": false
+    },
+    {
+      "id": "e932d12d-af62-43bd-8614-e69ddbaabc27",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈5.8°C, H≈-225%, E≈-7.3 kW).",
+      "recommendation": "Subir setpoint del HVAC y reducir ventilación fría.",
+      "resolved": false
+    },
+    {
+      "id": "b1f1381e-545a-4efe-b2ef-0b68ccc4698f",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈49.5°C, H≈-107%, E≈85.3 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "2bb2fb41-7463-4699-b3b8-5a8491acd548",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de 3.9°C respecto a la última lectura.",
+      "recommendation": "Verificar carga térmica (ocupación/solar).",
+      "resolved": false
+    },
+    {
+      "id": "b7357a92-b697-4ccc-8f2f-5020df0b07b1",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈68.8°C, H≈1%, E≈130.8 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "350a6834-04f8-4957-af2e-1ecc242d7bba",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈59.2°C, H≈94%, E≈103.0 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Activar deshumidificación o revisar filtraciones. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "4d8150f6-89fc-44c7-ab65-b1c135297d3d",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈54.4°C, H≈137%, E≈48.1 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Activar deshumidificación o revisar filtraciones. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "b44ca3a5-0d50-4a78-89a4-507ca8b75ed7",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈54.0°C, H≈106%, E≈7.5 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Activar deshumidificación o revisar filtraciones.",
+      "resolved": false
+    },
+    {
+      "id": "903ea53e-74ec-4751-8492-625b25d12752",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -3.2°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "28ee1564-cc2f-4b80-ab1d-e62dea836b5c",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈42.9°C, H≈56%, E≈32.6 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "2d815de9-17fb-494b-9119-0a0dd4228fed",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de 4.6°C respecto a la última lectura.",
+      "recommendation": "Verificar carga térmica (ocupación/solar).",
+      "resolved": false
+    },
+    {
+      "id": "a060cb89-b921-4184-8c47-2c01e1430cfa",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈39.6°C, H≈52%, E≈26.0 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "4b9c9bc5-98f6-4bef-92ca-59c4daa907ba",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -3.4°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "a29f1b95-15b2-43e7-9ff2-ca9073604369",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈38.1°C, H≈57%, E≈25.5 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "10b75d8b-5113-4242-bdcd-36451d224b45",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈36.7°C, H≈59%, E≈23.2 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "23cc85af-0681-409a-8621-e62df30a1460",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈35.6°C, H≈60%, E≈19.2 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "917f6348-c69a-4787-a7de-355c9a89d7da",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈33.9°C, H≈59%, E≈17.8 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "62309713-6791-4f25-8935-a92381139f27",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈32.4°C, H≈58%, E≈17.2 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "405f0bb0-0d7d-40ca-988c-e91ad6d35fed",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de 3.0°C respecto a la última lectura.",
+      "recommendation": "Verificar carga térmica (ocupación/solar).",
+      "resolved": false
+    },
+    {
+      "id": "f77fbe28-2af5-440c-a263-3f130f8d51ff",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "critical",
+      "title": "Riesgo crítico pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈31.6°C, H≈59%, E≈16.0 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación. Revisar sobrecarga de equipos y perfiles de uso.",
+      "resolved": false
+    },
+    {
+      "id": "9859043a-1838-478a-96d9-e5ed52b48f41",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈30.7°C, H≈57%, E≈14.8 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación.",
+      "resolved": false
+    },
+    {
+      "id": "3cdc5fe6-dcfa-4ceb-bb90-cf0a776a50cb",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈29.8°C, H≈56%, E≈14.9 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación.",
+      "resolved": false
+    },
+    {
+      "id": "ac98eb26-6e53-46d5-a095-f388f78eee7e",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -4.0°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
+    },
+    {
+      "id": "86c0c40f-2f4c-4038-84ab-eb67abd2f148",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈29.2°C, H≈53%, E≈14.4 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación.",
+      "resolved": false
+    },
+    {
+      "id": "16f0c2fa-15b0-446f-a9fb-c0a6cd99034f",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈28.6°C, H≈52%, E≈13.2 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación.",
+      "resolved": false
+    },
+    {
+      "id": "66a489fb-4213-41dd-a34d-39432ce01ffd",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "general",
+      "level": "warning",
+      "title": "Riesgo moderado pronosticado",
+      "message": "Se anticipan condiciones fuera de rango en ~60 min (T≈28.0°C, H≈50%, E≈13.0 kW).",
+      "recommendation": "Bajar setpoint del HVAC y mejorar ventilación.",
+      "resolved": false
+    },
+    {
+      "id": "adc87e2f-61fa-4fb0-a4cd-f4652be9e345",
+      "timestamp": "2025-11-12T22:53:14.937Z",
+      "floor": 3,
+      "variable": "temperature",
+      "level": "warning",
+      "title": "Cambio brusco de temperatura",
+      "message": "Variación de -4.8°C respecto a la última lectura.",
+      "recommendation": "Revisar setpoint HVAC.",
+      "resolved": false
     }
   ]
 }

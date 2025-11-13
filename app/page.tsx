@@ -8,12 +8,10 @@ import { TrendsCharts } from "@/components/trends-charts";
 import { AdvancedReports } from "@/components/advanced-reports";
 import { FloorDetailsPanel } from "@/components/floor-details-panel";
 import { SettingsPanel } from "@/components/settings-panel";
-import { DataSimulator } from "@/components/data-simulator";
 import { NotificationCenter } from "@/components/notification-center";
 import { HelpPanel } from "@/components/help-panel";
 import GenerateDataButton from "@/components/GenerateDataButton";
-
-// NUEVO: acceso rápido para carga manual desde el header
+// Acceso rápido para carga manual desde el header
 import ManualEntryButton from "@/components/ManualEntryButton";
 
 export default function Home() {
@@ -72,7 +70,6 @@ export default function Home() {
               <div className="flex gap-3 items-center">
                 {/* ÚNICO botón de generar datos (con triángulo) */}
                 <GenerateDataButton />
-                <DataSimulator />
                 <NotificationCenter />
                 {/* Acceso rápido: abre el formulario para el piso seleccionado (o 1) */}
                 <ManualEntryButton building="A" floor={selectedFloor ?? 1} />

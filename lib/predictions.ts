@@ -1,193 +1,214 @@
 // lib/predictions.ts
+import { randomUUID } from "crypto";
 import type { SensorReading, Prediction, Alert, AlertLevel } from "./types";
+import { getDB } from "./db";
 
-export class PredictionEngine {
-  // Proyección por regresión lineal simple (~60 min)
-  static predictTemperature(readings: SensorReading[]): number {
-    if (readings.length < 2) {
-      return readings.length > 0 ? readings[readings.length - 1].temperature_c : 22;
-    }
-    const sorted = [...readings].sort((a, b) => a.timestamp.getTime() - b.timestamp.getTime());
-    const n = sorted.length;
-    const lastTemp = sorted[n - 1].temperature_c;
+// ---------- utilidades numéricas ----------
+function toNum(v: any) {
+  if (typeof v === "number") return v;
+  if (v == null || v === "") return NaN;
+  const n = Number(v);
+  return Number.isFinite(n) ? n : NaN;
+}
 
-    // Tendencia con las últimas 10 lecturas
-    const recentCount = Math.min(10, n);
-    const recent = sorted.slice(n - recentCount);
-
-    let sumX = 0, sumY = 0, sumXY = 0, sumX2 = 0;
-    recent.forEach((r, i) => {
-      sumX += i;
-      sumY += r.temperature_c;
-      sumXY += i * r.temperature_c;
-      sumX2 += i * i;
-    });
-
-    const denom = recentCount * sumX2 - sumX * sumX;
-    const slope = denom !== 0 ? (recentCount * sumXY - sumX * sumY) / denom : 0;
-    const projection = 60; // 60 minutos
-    return lastTemp + slope * projection;
+function movingAverage(arr: number[], window: number): number[] {
+  const out: number[] = [];
+  let sum = 0;
+  const w = Math.max(1, window);
+  for (let i = 0; i < arr.length; i++) {
+    sum += arr[i];
+    if (i >= w) sum -= arr[i - w];
+    out.push(i >= w - 1 ? sum / w : arr[i]);
   }
+  return out;
+}
 
-  static predictHumidity(readings: SensorReading[]): number {
-    if (readings.length < 2) {
-      return readings.length > 0 ? readings[readings.length - 1].humidity_pct : 50;
-    }
-    const sorted = [...readings].sort((a, b) => a.timestamp.getTime() - b.timestamp.getTime());
-    const n = sorted.length;
-    const lastHumidity = sorted[n - 1].humidity_pct;
+function linearRegression(y: number[], xStepMinutes = 1) {
+  const n = y.length;
+  if (n === 0) return { slope: 0, intercept: y[0] ?? 0 };
+  const x = Array.from({ length: n }, (_, i) => i * xStepMinutes);
+  const sumX = x.reduce((a, b) => a + b, 0);
+  const sumY = y.reduce((a, b) => a + b, 0);
+  const sumXY = x.reduce((acc, xi, i) => acc + xi * y[i], 0);
+  const sumXX = x.reduce((acc, xi) => acc + xi * xi, 0);
+  const denom = n * sumXX - sumX * sumX;
+  if (denom === 0) return { slope: 0, intercept: sumY / n };
+  const slope = (n * sumXY - sumX * sumY) / denom;
+  const intercept = (sumY - slope * sumX) / n;
+  return { slope, intercept };
+}
 
-    const recentCount = Math.min(10, n);
-    const recent = sorted.slice(n - recentCount);
+function projectValue(slope: number, intercept: number, minutesAhead: number) {
+  return slope * minutesAhead + intercept;
+}
 
-    let sumX = 0, sumY = 0, sumXY = 0, sumX2 = 0;
-    recent.forEach((r, i) => {
-      sumX += i;
-      sumY += r.humidity_pct;
-      sumXY += i * r.humidity_pct;
-      sumX2 += i * i;
-    });
+// ---------- reglas/umbrales ----------
+const TEMP_OK_MIN = 18;
+const TEMP_OK_MAX = 28;
+const HUM_OK_MAX = 70;
+const ENERGY_OK_MAX = 15;
 
-    const denom = recentCount * sumX2 - sumX * sumX;
-    const slope = denom !== 0 ? (recentCount * sumXY - sumX * sumY) / denom : 0;
-    return Math.min(100, Math.max(0, lastHumidity + slope * 60));
-  }
+function levelFromValue(temp: number, hum: number, energy: number): AlertLevel {
+  let bad = 0;
+  if (!Number.isFinite(temp) || temp < TEMP_OK_MIN || temp > TEMP_OK_MAX) bad++;
+  if (Number.isFinite(hum) && hum > HUM_OK_MAX) bad++;
+  if (Number.isFinite(energy) && energy > ENERGY_OK_MAX) bad++;
+  if (bad >= 2) return "critical";
+  if (bad === 1) return "warning";
+  return "info";
+}
 
-  static predictEnergy(readings: SensorReading[]): number {
-    if (readings.length < 2) {
-      return readings.length > 0 ? readings[readings.length - 1].energy_kw : 5;
-    }
-    const sorted = [...readings].sort((a, b) => a.timestamp.getTime() - b.timestamp.getTime());
-    const n = sorted.length;
+function recommendationFromState(temp: number, hum: number, energy: number): string {
+  const out: string[] = [];
+  if (!Number.isFinite(temp)) out.push("Verificar sensor de temperatura.");
+  else if (temp > TEMP_OK_MAX) out.push("Bajar setpoint del HVAC y mejorar ventilación.");
+  else if (temp < TEMP_OK_MIN) out.push("Subir setpoint del HVAC y reducir ventilación fría.");
 
-    // Energía menos volátil → promedio últimas 20
-    const recentCount = Math.min(20, n);
-    const recent = sorted.slice(n - recentCount);
-    const avgEnergy = recent.reduce((sum, r) => sum + r.energy_kw, 0) / recentCount;
+  if (Number.isFinite(hum) && hum > HUM_OK_MAX) out.push("Activar deshumidificación o revisar filtraciones.");
+  if (Number.isFinite(energy) && energy > ENERGY_OK_MAX) out.push("Revisar sobrecarga de equipos y perfiles de uso.");
 
-    return Math.max(0, avgEnergy * 0.95); // leve ajuste a la baja
-  }
+  if (out.length === 0) return "Condiciones dentro de rango. Continuar monitoreo.";
+  return out.join(" ");
+}
 
-  static detectAnomalies(
-    reading: SensorReading,
-    prediction: Prediction
-  ): { level: AlertLevel; summary: string } {
-    const tempOk = reading.temperature_c >= 18 && reading.temperature_c <= 28;
-    const humidityOk = reading.humidity_pct >= 30 && reading.humidity_pct <= 70;
-    const energyOk = reading.energy_kw <= 15;
+// ---------- motor ----------
+export const PredictionEngine = {
+  // Proyección puntual +60 min combinando suavizado y tendencia lineal
+  predictTemperature(readings: SensorReading[], window = 8) {
+    const temps = readings
+      .map((r: SensorReading) => toNum(r.temperature_c))
+      .filter((n: number) => Number.isFinite(n));
+    if (temps.length === 0) return NaN;
+    const smooth = movingAverage(temps, Math.min(window, temps.length));
+    const { slope, intercept } = linearRegression(smooth, 1); // 1 min entre lecturas
+    return projectValue(slope, intercept, 60);
+  },
 
-    const predTempWarning = prediction.predicted_temp > 29.5 || prediction.predicted_temp < 16;
-    const predHumidityWarning = prediction.predicted_humidity > 75 || prediction.predicted_humidity < 25;
-    const predEnergyWarning = prediction.predicted_energy > 18;
+  predictHumidity(readings: SensorReading[], window = 8) {
+    const hums = readings
+      .map((r: SensorReading) => toNum(r.humidity_pct))
+      .filter((n: number) => Number.isFinite(n));
+    if (hums.length === 0) return NaN;
+    const smooth = movingAverage(hums, Math.min(window, hums.length));
+    const { slope, intercept } = linearRegression(smooth, 1);
+    return projectValue(slope, intercept, 60);
+  },
 
-    if (!tempOk || !humidityOk || !energyOk) {
-      if (reading.temperature_c > 30 || reading.humidity_pct > 80 || reading.energy_kw > 20) {
-        return { level: "critical", summary: "Critical environmental conditions detected" };
+  predictEnergy(readings: SensorReading[], window = 8) {
+    const en = readings
+      .map((r: SensorReading) => toNum(r.energy_kw))
+      .filter((n: number) => Number.isFinite(n));
+    if (en.length === 0) return NaN;
+    const smooth = movingAverage(en, Math.min(window, en.length));
+    const { slope, intercept } = linearRegression(smooth, 1);
+    return projectValue(slope, intercept, 60);
+  },
+
+  // Serie futura (para mostrar curva de predicción en la UI)
+  async predictSeries(
+    floor: number,
+    horizonMinutes = 60,
+    stepMinutes = 5,
+  ): Promise<{
+    futureTimestamps: Date[];
+    temp: number[];
+    hum: number[];
+    energy: number[];
+  }> {
+    const db = getDB();
+    const history: SensorReading[] = db.getReadings(floor, 240); // últimas 4h
+
+    const temps = history
+      .map((r: SensorReading) => toNum(r.temperature_c))
+      .filter((n: number) => Number.isFinite(n));
+    const hums = history
+      .map((r: SensorReading) => toNum(r.humidity_pct))
+      .filter((n: number) => Number.isFinite(n));
+    const en = history
+      .map((r: SensorReading) => toNum(r.energy_kw))
+      .filter((n: number) => Number.isFinite(n));
+
+    const ts0 = new Date();
+
+    function proj(arr: number[]) {
+      if (arr.length === 0) {
+        return Array.from({ length: Math.ceil(horizonMinutes / stepMinutes) }, () => NaN);
       }
-      return { level: "warning", summary: "Warning: Environmental parameters out of range" };
+      const smooth = movingAverage(arr, Math.min(8, arr.length));
+      const { slope, intercept } = linearRegression(smooth, 1);
+      const out: number[] = [];
+      for (let m = stepMinutes; m <= horizonMinutes; m += stepMinutes) {
+        out.push(projectValue(slope, intercept, m));
+      }
+      return out;
     }
 
-    if (predTempWarning || predHumidityWarning || predEnergyWarning) {
-      return { level: "warning", summary: "Warning: Predicted anomaly in next hour" };
-    }
+    const tempF = proj(temps);
+    const humF = proj(hums);
+    const enF = proj(en);
 
-    return { level: "ok", summary: "All systems normal" };
-  }
+    const futureTimestamps = Array.from(
+      { length: tempF.length },
+      (_, i) => new Date(ts0.getTime() + (i + 1) * stepMinutes * 60_000),
+    );
 
-  static generateAlerts(
-    reading: SensorReading,
-    prediction: Prediction,
-    previousReading: SensorReading | null
-  ): Alert[] {
+    return { futureTimestamps, temp: tempF, hum: humF, energy: enF };
+  },
+
+  // Crea alertas con nivel y recomendación (con chequeo de salto brusco)
+  generateAlerts(reading: SensorReading, prediction: Prediction, prev?: SensorReading): Alert[] {
+    const now = new Date();
     const alerts: Alert[] = [];
-    const baseId = `${reading.floor}-${reading.timestamp.getTime()}`;
 
-    // Temperatura
-    if (reading.temperature_c > 28) {
-      alerts.push({
-        id: `${baseId}-temp-high`,
-        timestamp: reading.timestamp,
-        floor: reading.floor,
-        variable: "temperature",
-        level: reading.temperature_c > 30 ? "critical" : "warning",
-        title: "High Temperature",
-        message: `Floor ${reading.floor}: Temperature at ${reading.temperature_c.toFixed(1)}°C`,
-        recommendation: `Adjust setpoint to 24°C in next 15 min; check HVAC system capacity`,
-        resolved: false,
-      });
-    }
-    if (reading.temperature_c < 18) {
-      alerts.push({
-        id: `${baseId}-temp-low`,
-        timestamp: reading.timestamp,
-        floor: reading.floor,
-        variable: "temperature",
-        level: "warning",
-        title: "Low Temperature",
-        message: `Floor ${reading.floor}: Temperature at ${reading.temperature_c.toFixed(1)}°C`,
-        recommendation: `Increase heating; inspect thermal seals on windows and doors`,
-        resolved: false,
-      });
-    }
+    const level = levelFromValue(
+      toNum(prediction.predicted_temp),
+      toNum(prediction.predicted_humidity),
+      toNum(prediction.predicted_energy),
+    );
 
-    // Humedad
-    if (reading.humidity_pct > 70) {
+    if (level !== "info") {
       alerts.push({
-        id: `${baseId}-hum-high`,
-        timestamp: reading.timestamp,
+        id: randomUUID(),
+        timestamp: now,
         floor: reading.floor,
-        variable: "humidity",
-        level: "warning",
-        title: "High Humidity",
-        message: `Floor ${reading.floor}: Humidity at ${reading.humidity_pct.toFixed(1)}%`,
-        recommendation: `Increase ventilation; check dehumidification system`,
-        resolved: false,
-      });
-    }
-    if (previousReading && Math.abs(reading.humidity_pct - previousReading.humidity_pct) >= 15) {
-      alerts.push({
-        id: `${baseId}-hum-jump`,
-        timestamp: reading.timestamp,
-        floor: reading.floor,
-        variable: "humidity",
-        level: "info",
-        title: "Humidity Jump",
-        message: `Sudden humidity change: ${previousReading.humidity_pct}% → ${reading.humidity_pct}%`,
-        recommendation: `Inspect occupancy/ventilation events`,
+        variable: "general",
+        level,
+        title: level === "critical" ? "Riesgo crítico pronosticado" : "Riesgo moderado pronosticado",
+        message: `Se anticipan condiciones fuera de rango en ~60 min (T≈${prediction.predicted_temp?.toFixed?.(
+          1,
+        )}°C, H≈${prediction.predicted_humidity?.toFixed?.(0)}%, E≈${prediction.predicted_energy?.toFixed?.(
+          1,
+        )} kW).`,
+        recommendation: recommendationFromState(
+          toNum(prediction.predicted_temp),
+          toNum(prediction.predicted_humidity),
+          toNum(prediction.predicted_energy),
+        ),
         resolved: false,
       });
     }
 
-    // Energía
-    if (reading.energy_kw > 15) {
-      alerts.push({
-        id: `${baseId}-energy-high`,
-        timestamp: reading.timestamp,
-        floor: reading.floor,
-        variable: "energy",
-        level: reading.energy_kw > 20 ? "critical" : "warning",
-        title: "High Energy Consumption",
-        message: `Floor ${reading.floor}: Consuming ${reading.energy_kw.toFixed(2)} kW`,
-        recommendation: `Redistribute load to other floors or reduce HVAC intensity`,
-        resolved: false,
-      });
-    }
-
-    // Predicciones
-    if (prediction.predicted_temp > 29.5) {
-      alerts.push({
-        id: `${baseId}-pred-temp`,
-        timestamp: new Date(reading.timestamp.getTime() + 60 * 60 * 1000), // +60min
-        floor: reading.floor,
-        variable: "temperature",
-        level: "warning",
-        title: "Predicted Temperature Spike",
-        message: `Floor ${reading.floor}: Predicted to reach ${prediction.predicted_temp.toFixed(1)}°C in 60 min`,
-        recommendation: `Preemptively adjust cooling; expected high occupancy or solar gain`,
-        resolved: false,
-      });
+    // Alerta por cambio brusco de temperatura vs lectura previa
+    if (prev) {
+      const dt = toNum(reading.temperature_c) - toNum(prev.temperature_c);
+      if (Number.isFinite(dt) && Math.abs(dt) >= 3) {
+        alerts.push({
+          id: randomUUID(),
+          timestamp: now,
+          floor: reading.floor,
+          variable: "temperature",
+          level: Math.abs(dt) >= 5 ? "critical" : "warning",
+          title: "Cambio brusco de temperatura",
+          message: `Variación de ${dt.toFixed(1)}°C respecto a la última lectura.`,
+          recommendation: dt > 0 ? "Verificar carga térmica (ocupación/solar)." : "Revisar setpoint HVAC.",
+          resolved: false,
+        });
+      }
     }
 
     return alerts;
-  }
-}
+  },
+};
+
+// 👇 Esto permite también import por default si lo necesitas
+export default PredictionEngine;

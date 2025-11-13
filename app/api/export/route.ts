@@ -1,7 +1,7 @@
-// API endpoint to export data as CSV o JSON con el mismo endpoint
+// app/api/export/route.ts
 import { type NextRequest, NextResponse } from "next/server";
-import { getDB } from "@/lib/db";
-import type { SensorReading, Alert } from "@/lib/smartfloors/types"
+import { getDB } from "../../../lib/db";
+import type { SensorReading, Alert } from "../../../lib/types";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -30,10 +30,11 @@ function fileName(type: ExportType, format: ExportFormat) {
 export async function GET(request: NextRequest) {
   try {
     const db = getDB();
-    const sp = request.nextUrl.searchParams;
+    await db.ready();
 
-    const type = (sp.get("type") || "readings").toLowerCase() as ExportType; // readings | alerts
-    const format = (sp.get("format") || "csv").toLowerCase() as ExportFormat; // csv | json
+    const sp = request.nextUrl.searchParams;
+    const type = (sp.get("type") || "readings").toLowerCase() as ExportType;
+    const format = (sp.get("format") || "csv").toLowerCase() as ExportFormat;
     const floorParam = sp.get("floor");
     const floorNum = floorParam ? Number.parseInt(floorParam) : undefined;
 
@@ -44,17 +45,17 @@ export async function GET(request: NextRequest) {
       return NextResponse.json({ error: "Invalid format" }, { status: 400 });
     }
 
-    // ---------- OBTENER DATOS ----------
+    // ----- OBTENER DATOS DESDE MYSQL -----
     let data: SensorReading[] | Alert[] = [];
+
     if (type === "readings") {
-      data = db.getReadings(floorNum) as SensorReading[];
+      data = (await db.getReadings(floorNum, 240)) as SensorReading[];
     } else {
-      data = db.getAlerts() as Alert[];
+      data = (await db.getAlerts(floorNum)) as Alert[];
     }
 
-    // ---------- RESPUESTA JSON ----------
+    // ----- FORMATO JSON -----
     if (format === "json") {
-      // Normalizamos timestamp a ISO string para consistencia en el archivo
       const normalized =
         type === "readings"
           ? (data as SensorReading[]).map((r) => ({
@@ -72,14 +73,18 @@ export async function GET(request: NextRequest) {
         status: 200,
         headers: {
           "Content-Type": "application/json; charset=utf-8",
-          "Content-Disposition": `attachment; filename="${fileName(type, "json")}"`,
+          "Content-Disposition": `attachment; filename="${fileName(
+            type,
+            "json",
+          )}"`,
           "Cache-Control": "no-store",
         },
       });
     }
 
-    // ---------- RESPUESTA CSV ----------
+    // ----- FORMATO CSV -----
     let csv = "";
+
     if (type === "readings") {
       csv = "timestamp,building,floor,temperature_c,humidity_pct,energy_kw\n";
       for (const r of data as SensorReading[]) {
@@ -87,29 +92,30 @@ export async function GET(request: NextRequest) {
           toISO(r.timestamp),
           r.building,
           String(r.floor),
-          (typeof r.temperature_c === "number"
+          typeof r.temperature_c === "number"
             ? r.temperature_c.toFixed(2)
-            : String(r.temperature_c)),
-          (typeof r.humidity_pct === "number"
+            : String(r.temperature_c),
+          typeof r.humidity_pct === "number"
             ? r.humidity_pct.toFixed(2)
-            : String(r.humidity_pct)),
-          (typeof r.energy_kw === "number"
+            : String(r.humidity_pct),
+          typeof r.energy_kw === "number"
             ? r.energy_kw.toFixed(2)
-            : String(r.energy_kw)),
+            : String(r.energy_kw),
         ].join(",");
         csv += line + "\n";
       }
     } else {
-      csv = "timestamp,floor,variable,level,title,message,recommendation,resolved\n";
+      csv =
+        "timestamp,floor,variable,level,title,message,recommendation,resolved\n";
       for (const a of data as Alert[]) {
         const line = [
           toISO(a.timestamp),
-          String(a.floor),
+          String(a.floor ?? ""),
           a.variable,
           a.level,
           `"${csvEscape(a.title)}"`,
           `"${csvEscape(a.message)}"`,
-          `"${csvEscape(a.recommendation)}"`,
+          `"${csvEscape(a.recommendation ?? "")}"`,
           String(a.resolved),
         ].join(",");
         csv += line + "\n";
@@ -120,12 +126,18 @@ export async function GET(request: NextRequest) {
       status: 200,
       headers: {
         "Content-Type": "text/csv; charset=utf-8",
-        "Content-Disposition": `attachment; filename="${fileName(type, "csv")}"`,
+        "Content-Disposition": `attachment; filename="${fileName(
+          type,
+          "csv",
+        )}"`,
         "Cache-Control": "no-store",
       },
     });
   } catch (error) {
     console.error("Error exporting data:", error);
-    return NextResponse.json({ error: "Failed to export data" }, { status: 400 });
+    return NextResponse.json(
+      { error: "Failed to export data" },
+      { status: 400 },
+    );
   }
 }
