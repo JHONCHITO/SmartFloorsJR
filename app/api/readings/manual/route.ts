@@ -1,6 +1,6 @@
 // app/api/readings/manual/route.ts
 import { NextResponse } from "next/server";
-import { addReading, getFloors } from "@/lib/db.mysql";
+import { addReading, getFloors } from "@/lib/db-mysql";
 
 export async function POST(req: Request) {
   try {

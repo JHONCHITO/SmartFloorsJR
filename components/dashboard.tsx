@@ -125,7 +125,11 @@ export function Dashboard({ onFloorSelect }: DashboardProps) {
             </div>
           </div>
           <div className="mt-4 h-2 bg-secondary rounded-full overflow-hidden">
-            <div className="h-full bg-gradient-to-r from-chart-2 to-accent" style={{ width: `${avgHumidity}%` }}></div>
+            {/* Aquí estaba `bg-gradient-to-r`; cambiado a `bg-linear-to-r` */}
+            <div
+              className="h-full bg-linear-to-r from-chart-2 to-accent"
+              style={{ width: `${avgHumidity}%` }}
+            ></div>
           </div>
         </div>
       </div>

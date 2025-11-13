@@ -258,28 +258,28 @@ export function AlertsTable() {
         <h4 className="font-bold mb-4 text-foreground">Guía de Niveles de Severidad</h4>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
           <div className="flex items-start gap-3 p-3 bg-white/30 rounded-lg backdrop-blur-sm">
-            <CheckCircle className="w-5 h-5 text-accent flex-shrink-0 mt-0.5" />
+            <CheckCircle className="w-5 h-5 text-accent shrink-0 mt-0.5" />
             <div>
               <p className="font-semibold text-accent">OK</p>
               <p className="text-xs text-muted-foreground">Sistema operativo</p>
             </div>
           </div>
           <div className="flex items-start gap-3 p-3 bg-white/30 rounded-lg backdrop-blur-sm">
-            <AlertCircle className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
+            <AlertCircle className="w-5 h-5 text-primary shrink-0 mt-0.5" />
             <div>
               <p className="font-semibold text-primary">Información</p>
               <p className="text-xs text-muted-foreground">Datos de referencia</p>
             </div>
           </div>
           <div className="flex items-start gap-3 p-3 bg-white/30 rounded-lg backdrop-blur-sm">
-            <AlertTriangle className="w-5 h-5 text-chart-3 flex-shrink-0 mt-0.5" />
+            <AlertTriangle className="w-5 h-5 text-chart-3 shrink-0 mt-0.5" />
             <div>
               <p className="font-semibold text-chart-3">Precaución</p>
               <p className="text-xs text-muted-foreground">Revisar pronto</p>
             </div>
           </div>
           <div className="flex items-start gap-3 p-3 bg-white/30 rounded-lg backdrop-blur-sm">
-            <Zap className="w-5 h-5 text-destructive flex-shrink-0 mt-0.5" />
+            <Zap className="w-5 h-5 text-destructive shrink-0 mt-0.5" />
             <div>
               <p className="font-semibold text-destructive">Crítico</p>
               <p className="text-xs text-muted-foreground">Acción inmediata</p>
