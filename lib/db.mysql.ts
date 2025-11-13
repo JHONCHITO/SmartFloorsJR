@@ -10,7 +10,11 @@ export const pool = mysql.createPool({
   connectionLimit: 10,
 });
 
-// ---------- Helpers para INSERTS ----------
+// Tipos usados en varias partes del proyecto
+export type AlertLevel = "ok" | "info" | "warning" | "critical";
+export type Variable = "temperature" | "humidity" | "energy" | "general";
+
+// ---------- INSERTS ----------
 
 export async function addReading(data: {
   buildingId: number;
@@ -65,8 +69,8 @@ export async function addPrediction(data: {
 export async function addAlert(data: {
   buildingId: number;
   floorId: number;
-  variable: string;
-  level: string;
+  variable: Variable;
+  level: AlertLevel;
   title: string;
   message: string;
   recommendation: string | null;
@@ -89,4 +93,56 @@ export async function addAlert(data: {
       data.resolved ? 1 : 0,
     ],
   );
+}
+
+// ---------- QUERIES ----------
+
+// Últimas alertas (con filtros opcionales)
+export async function getAlerts(options?: {
+  floorId?: number;
+  level?: AlertLevel;
+  limit?: number;
+}) {
+  const where: string[] = [];
+  const params: any[] = [];
+
+  if (options?.floorId) {
+    where.push("floor_id = ?");
+    params.push(options.floorId);
+  }
+  if (options?.level) {
+    where.push("level = ?");
+    params.push(options.level);
+  }
+
+  const limit = options?.limit ?? 20;
+
+  const [rows] = await pool.query(
+    `
+      SELECT *
+      FROM alerts
+      ${where.length ? "WHERE " + where.join(" AND ") : ""}
+      ORDER BY ts DESC
+      LIMIT ?
+    `,
+    [...params, limit],
+  );
+
+  return rows as any[];
+}
+
+// Preferencias globales del sistema (id=1)
+export async function getPreferences() {
+  const [rows] = await pool.query(
+    `
+      SELECT *
+      FROM preferences
+      WHERE id = 1
+      LIMIT 1
+    `,
+  );
+
+  if (!Array.isArray(rows) || rows.length === 0) return null;
+
+  return rows[0] as any;
 }
